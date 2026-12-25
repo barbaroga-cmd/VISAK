@@ -87,3 +87,12 @@
 - Recorded 11 refinement findings NFR-C01–NFR-C11 covering cross-business aggregation privacy, significant-event history, security incidents, import/retry integrity, backup and recovery scope, AI-process security, mobile interruption handling, data lifecycle, practical accessibility, decision traceability, and verification evidence.
 - Recommended refining existing NFR IDs for version 0.2 rather than expanding the list without need.
 - Updated README and PROJECT_STATE. The review remains documentary and does not establish legal compliance, security, field validity, or technical feasibility.
+
+
+## 2026-12-25 — Non-functional requirements refinement v0.2
+- Refined docs/NON_FUNCTIONAL_REQUIREMENTS_SR.md and docs/NON_FUNCTIONAL_REQUIREMENTS_EN.md, preserving all 24 existing requirement IDs (NFR-001–NFR-024).
+- Incorporated the 11 coverage-review findings NFR-C01–NFR-C11 into the relevant acceptance criteria.
+- Strengthened controls for cross-business aggregation privacy, business-event history, security-incident response, duplicate/retry integrity, backup scope and isolated recovery, AI input/context/output security, weak-connectivity and unknown action states, mobile error prevention, decision reconstruction, and retention/deletion/export lifecycle.
+- Added verification-evidence methods and a minimum critical verification checklist; numeric thresholds and technology-dependent targets remain open.
+- No technology, architecture, provider, MVP, or production implementation was selected or approved.
+- Updated README and PROJECT_STATE; Serbian and English specifications are maintained as separate, aligned documents.
