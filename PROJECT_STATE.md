@@ -58,3 +58,8 @@
 - Contact records are to be kept separate from research data; identifying details must not be stored in the public repository.
 - Questionnaire and workflow remain untested and require a 1–2 participant pilot.
 - No fieldwork or participant responses have been collected.
+
+
+## Regulatory and safety framework
+
+Initial bilingual regulatory and safety framework created in `docs/REGULATORY_AND_SAFETY_FRAMEWORK_SR.md` and `docs/REGULATORY_AND_SAFETY_FRAMEWORK_EN.md`. It defines the need to distinguish food/product/by-product/waste status, food safety and traceability, waste permits, animal-feed restrictions, data protection, and a regulatory checkpoint for recommendations. This is a research baseline, not legal advice or a completed compliance assessment. Further legal and sectoral verification remains required. No implementation or MVP approval is implied.
