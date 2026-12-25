@@ -33,3 +33,8 @@
 - Updated both research plans to recognise email questionnaires as an equal participation method and conversations as optional.
 - Defined response statuses, limited reminders, partial-response handling, respondent IDs, separation of contact details from research records, evidence classification and quality limitations.
 - No real-world pilot or fieldwork has been conducted.
+
+
+## 2026-12-25 — Regulatory and safety framework
+
+Created bilingual initial regulatory and safety framework documents. Covered material status and by-product criteria under Law on Waste Management 109/2025, waste-management permits and roles, food safety/HACCP and traceability, animal-feed/veterinary constraints, packaging and special waste streams, resource-efficiency safety, personal/business data protection, recommendation checkpoints, and unresolved legal verification tasks. The documents are research baselines, not legal advice or final compliance sign-off.
