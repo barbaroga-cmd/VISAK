@@ -6,9 +6,15 @@
 
 ## Početni obuhvat
 - Početno tržište: Srbija.
-- Primarni korisnici: pekare, pekarske firme, poslastičarnice i radionice torti i kolača.
+- Primarni korisnik: jedna pekara ili poslastičarnica koja samostalno koristi alat za svoje poslovanje.
+- Svaki poslovni subjekt koristi svoje podatke nezavisno. Mreže, udruživanje količina i koordinacija između nezavisnih firmi nisu deo proizvoda.
+- Spoljni operateri i pružaoci usluga mogu biti istraženi kao opcije za konkretnu pekaru, bez potrebe da budu korisnici VIŠAK-a.
 - Fokus: sprečavanje gubitaka, identifikacija tokova, procena vrednosti, izbor najboljih opcija i praćenje rezultata.
 - Sistem ne obavlja fizičko sakupljanje, transport ili preradu.
+
+## Prvi funkcionalni prototip
+- [Otvori prototip evidencije gubitaka](prototype/index.html) — unos količina i troška, pregled kategorija, osnovni signali i izvoz CSV.
+- Podaci se trenutno čuvaju lokalno u pregledaču na uređaju; prototip nije produkcioni sistem niti sinhronizuje podatke između uređaja.
 
 ## Koncept proizvoda
 1. **Inteligencija** — prepoznavanje, analiza, istraživanje i preporuka.
