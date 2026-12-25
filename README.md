@@ -52,3 +52,9 @@ Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, z
 
 - [Regulatorni i bezbednosni okvir sistema VIŠAK — srpski](docs/REGULATORY_AND_SAFETY_FRAMEWORK_SR.md)
 - [Regulatory and Safety Framework — English](docs/REGULATORY_AND_SAFETY_FRAMEWORK_EN.md)
+
+
+## Functional map
+
+- [Funkcionalna mapa sistema VIŠAK — srpski](docs/FUNCTIONAL_MAP_SR.md)
+- [Functional Map of the VIŠAK System — English](docs/FUNCTIONAL_MAP_EN.md)
