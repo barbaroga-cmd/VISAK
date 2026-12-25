@@ -243,6 +243,6 @@ This version does not define:
 - A requirement without verifiable acceptance criteria is not ready for approval.
 - Priorities are assigned only after value, risk, dependencies, and feasibility are assessed.
 
-## 7. Proposed next step
+## 7. Next step
 
-Recheck coverage and testability of version 0.2. Then elaborate non-functional requirements without assuming a technology, architecture, or MVP scope.
+The integrated review of functional and non-functional requirements is recorded in `REQUIREMENTS_COVERAGE_REVIEW_EN.md` and its Serbian version. Do not repeat a broad coverage review or add requirements without a specific identified gap. The next work should focus on a small set of critical test scenarios and only the ambiguities that prevent their definition.
