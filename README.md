@@ -20,6 +20,7 @@
 - [Istraživačka osnova — SR](docs/RESEARCH_BASELINE_SR.md) | [EN](docs/RESEARCH_BASELINE_EN.md)
 - [Koncept proizvoda — SR](docs/PRODUCT_CONCEPT_SR.md) | [EN](docs/PRODUCT_CONCEPT_EN.md)
 - [Upravljanje projektom — SR](docs/GOVERNANCE_SR.md) | [EN](docs/GOVERNANCE_EN.md)
+- [Plan istraživanja — SR](docs/RESEARCH_PLAN_SR.md) | [EN](docs/RESEARCH_PLAN_EN.md)
 - [Trenutno stanje](PROJECT_STATE.md)
 - [Razvojni dnevnik](DEVELOPMENT_LOG.md)
 - [Dnevnik odluka](DECISION_LOG.md)
