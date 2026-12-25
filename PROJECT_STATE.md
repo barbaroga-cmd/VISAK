@@ -14,7 +14,7 @@
 - Six initial end-to-end user scenarios created in Serbian and English.
 - Functional requirements specification refined to version 0.2 in Serbian and English, with 38 candidate requirements (FR-001–FR-038), acceptance criteria, and expanded traceability.
 - Functional requirements coverage review updated to version 0.2 in Serbian and English; all eight findings G-01–G-08 have been addressed at the documentary requirement level.
-- Initial non-functional requirements specification v0.1 created in Serbian and English, with 24 candidate requirements (NFR-001–NFR-024).
+- Non-functional requirements specification refined to v0.2 in Serbian and English, preserving 24 candidate requirements (NFR-001–NFR-024) and incorporating justified findings NFR-C01–NFR-C11.
 - NFR coverage review v0.1 created in Serbian and English; 11 refinement findings (NFR-C01–NFR-C11) recorded for the next NFR revision.
 
 ## Confirmed boundaries
@@ -50,22 +50,24 @@
 - A further testability review is needed alongside the non-functional requirements and before any implementation approval.
 
 ## Non-functional requirements status
-- 24 candidate requirements (NFR-001–NFR-024) drafted in Serbian and English.
+- 24 candidate requirements (NFR-001–NFR-024) refined to version 0.2 in Serbian and English.
+- Existing requirement IDs were preserved; acceptance criteria were expanded for controlled cross-business aggregation, significant-event history, incident response, duplicate/retry handling, complete backup and isolated recovery, AI input/output safeguards, weak-connectivity states, accessibility/error prevention, decision reconstruction, and retention/export lifecycle.
 - Coverage includes business-data isolation, authentication, authorisation, encryption, secrets, event logging, privacy, retention, integrity, backups/recovery, availability, performance, mobile usability, accessibility, localisation, calculation reliability, AI reliability, safe failure, maintainability, integrations, monitoring, cost control, compliance change management, and portability.
+- Added verification-evidence methods (test, inspection, demonstration, simulation, record review, and procedure review) and minimum critical verification coverage.
 - Numeric targets, technology, architecture, certification, hosting, and MVP remain undecided.
 - This is a working specification, not a security certification or implementation approval.
 
 ## NFR coverage review result
 - The 24 candidate NFRs cover the main quality domains; no major new NFR category is currently required.
 - The review checked FR-001–FR-038, scenarios S01–S06, and the regulatory/safety framework.
-- Eleven refinement findings NFR-C01–NFR-C11 were recorded, covering cross-business aggregation privacy, significant-event history, security incidents, import/retry integrity, backup and recovery scope, AI-process security, mobile interruption handling, data lifecycle, practical accessibility, decision traceability, and verification evidence.
+- Eleven refinement findings NFR-C01–NFR-C11 were incorporated into NFR v0.2, covering cross-business aggregation privacy, significant-event history, security incidents, import/retry integrity, backup and recovery scope, AI-process security, mobile interruption handling, data lifecycle, practical accessibility, decision traceability, and verification evidence.
 - No direct duplicate among NFR-001–NFR-024 requires immediate removal.
 - The review is documentary and does not establish security, legal compliance, field validity, or technical feasibility.
 
 ## Next priorities
-1. Refine NFR-001–NFR-024 into version 0.2, preserving existing IDs and incorporating justified findings NFR-C01–NFR-C11.
-2. Verify Serbian/English alignment and complete FR/NFR/scenario traceability.
-3. Elaborate critical test scenarios and quality gates, especially data isolation, recovery, safe unknown-state handling, mobile interruption behaviour, and AI reliability.
+1. Conduct a joint review of FR-001–FR-038 and NFR-001–NFR-024, including end-to-end scenario traceability and acceptance criteria.
+2. Elaborate a consolidated quality gate and critical test scenarios, especially data isolation, recovery, safe unknown-state handling, mobile interruption behaviour, and AI reliability.
+3. Resolve remaining requirement-level ambiguities without selecting technology or MVP prematurely.
 4. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
 
 ## Not yet approved
