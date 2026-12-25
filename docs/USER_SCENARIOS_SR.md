@@ -2,7 +2,7 @@
 
 **Verzija:** 0.1  
 **Datum:** 25.12.2026.  
-**Status:** Radni scenariji za razradu funkcionalних zahteva; nisu potvrđeni terenskim pilotom niti predstavljaju odobren MVP.
+**Status:** Radni scenariji za razradu funkcionalnih zahteva; nisu potvrđeni terenskim pilotom niti predstavljaju odobren MVP.
 
 ## Svrha i pravila tumačenja
 
