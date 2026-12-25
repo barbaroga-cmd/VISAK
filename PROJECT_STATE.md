@@ -3,7 +3,7 @@
 **Last updated:** 2026-12-25  
 **Project name:** VIŠAK  
 **Repository:** barbaroga-cmd/VISAK  
-**Phase:** Concept, functional analysis, and research preparation
+**Phase:** First working prototype — single-business loss tracking
 
 ## Current position
 - Bilingual project foundation and research preparation materials established.
@@ -79,3 +79,13 @@
 
 ## Evidence and status discipline
 Research instruments, scenarios, requirements, and coverage review are preparatory artefacts. No participant responses, field validation, operational pilot, or market-demand proof have been collected. Scenario examples must not be presented as verified market facts. Legal and safety requirements require case-specific and current professional verification.
+
+
+## Current product direction — accepted 2026-12-25
+- The operating unit is one independent bakery/pastry business using VIŠAK for its own problems and data.
+- Cross-business networks, pooled quantities, joint coordination, and exchange of business data are outside the product scope.
+- External service providers may be researched as options for an individual business; they are not system participants or a prerequisite for usefulness.
+- FR-035 now concerns analysis across locations belonging to the same business only.
+- The first working prototype is `prototype/index.html`: a mobile-friendly loss ledger with local persistence, cost calculation, category breakdown, basic signals, and CSV export.
+- Prototype data remain in the current browser/device. This is an experimental local prototype, not secure multi-user or production storage.
+- Immediate development focus: test the first workflow, identify practical friction, and improve the tool based on actual use. Avoid creating further documents unless they directly enable implementation or verification.
