@@ -15,6 +15,7 @@
 - Functional requirements specification refined to version 0.2 in Serbian and English, with 38 candidate requirements (FR-001–FR-038), acceptance criteria, and expanded traceability.
 - Functional requirements coverage review updated to version 0.2 in Serbian and English; all eight findings G-01–G-08 have been addressed at the documentary requirement level.
 - Initial non-functional requirements specification v0.1 created in Serbian and English, with 24 candidate requirements (NFR-001–NFR-024).
+- NFR coverage review v0.1 created in Serbian and English; 11 refinement findings (NFR-C01–NFR-C11) recorded for the next NFR revision.
 
 ## Confirmed boundaries
 - Digital system only; no physical collection, transport, or processing.
@@ -30,6 +31,7 @@
 - Functional requirements: docs/FUNCTIONAL_REQUIREMENTS_SR.md and docs/FUNCTIONAL_REQUIREMENTS_EN.md.
 - Requirements coverage review: docs/REQUIREMENTS_COVERAGE_REVIEW_SR.md and docs/REQUIREMENTS_COVERAGE_REVIEW_EN.md.
 - Non-functional requirements: docs/NON_FUNCTIONAL_REQUIREMENTS_SR.md and docs/NON_FUNCTIONAL_REQUIREMENTS_EN.md.
+- NFR coverage review: docs/NFR_COVERAGE_REVIEW_SR.md and docs/NFR_COVERAGE_REVIEW_EN.md.
 - Regulatory and safety framework: docs/REGULATORY_AND_SAFETY_FRAMEWORK_SR.md and docs/REGULATORY_AND_SAFETY_FRAMEWORK_EN.md.
 
 ## Coverage review result
@@ -53,10 +55,18 @@
 - Numeric targets, technology, architecture, certification, hosting, and MVP remain undecided.
 - This is a working specification, not a security certification or implementation approval.
 
+## NFR coverage review result
+- The 24 candidate NFRs cover the main quality domains; no major new NFR category is currently required.
+- The review checked FR-001–FR-038, scenarios S01–S06, and the regulatory/safety framework.
+- Eleven refinement findings NFR-C01–NFR-C11 were recorded, covering cross-business aggregation privacy, significant-event history, security incidents, import/retry integrity, backup and recovery scope, AI-process security, mobile interruption handling, data lifecycle, practical accessibility, decision traceability, and verification evidence.
+- No direct duplicate among NFR-001–NFR-024 requires immediate removal.
+- The review is documentary and does not establish security, legal compliance, field validity, or technical feasibility.
+
 ## Next priorities
-1. Review NFR coverage and testability against FR-001–FR-038, scenarios S01–S06, and the regulatory/safety framework.
-2. Elaborate critical test scenarios and quality gates, especially data isolation, recovery, safe unknown-state handling, mobile usability, and AI reliability.
-3. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
+1. Refine NFR-001–NFR-024 into version 0.2, preserving existing IDs and incorporating justified findings NFR-C01–NFR-C11.
+2. Verify Serbian/English alignment and complete FR/NFR/scenario traceability.
+3. Elaborate critical test scenarios and quality gates, especially data isolation, recovery, safe unknown-state handling, mobile interruption behaviour, and AI reliability.
+4. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
 
 ## Not yet approved
 - MVP scope.
