@@ -64,7 +64,9 @@ Istraživanje ne treba da potvrdi unapred zadatu ideju. Njegova svrha je da otkr
 
 ## 4. Metod
 
-Primarni metod: polustrukturisani razgovori sa vlasnicima, rukovodiocima i zaposlenima koji neposredno poznaju proizvodnju, nabavku, prodaju ili upravljanje viškovima.
+Primarni pristup: istraživanje na daljinu, sa e-mail upitnikom kao ravnopravnim načinom učešća i kratkim polustrukturisanim razgovorima kao alternativom ili dopunom. Učesnik bira način koji mu najviše odgovara. E-mail odgovori mogu biti delimični; nije uslov da svaki učesnik obavi razgovor ili odgovori na sva pitanja.
+
+Razgovori sa vlasnicima, rukovodiocima i zaposlenima koji neposredno poznaju proizvodnju, nabavku, prodaju ili upravljanje viškovima ostaju važni za razjašnjavanje konkretnih slučajeva i dublje razumevanje nalaza. Detaljan postupak rada na daljinu definisan je u `REMOTE_RESEARCH_PROTOCOL_SR.md`.
 
 Preporučeni početni obim: **12–15 razgovora** kao eksplorativni uzorak, ne kao reprezentativno istraživanje tržišta. Uzorak treba da obuhvati različite profile:
 - male samostalne pekare;
@@ -169,3 +171,12 @@ Istraživačka faza nije završena samo zato što je obavljen planirani broj raz
 ## 12. Ograničenja
 
 Ovaj plan je predlog. Intervjui nisu sprovedeni, uzorak nije reprezentativan, a spremnost na plaćanje ne može se dokazati samo pozitivnom reakcijom na ideju. Potrebni su dodatni dokazi iz stvarnog ponašanja, postojećih troškova i, kasnije, pilot-primene.
+
+
+## 11. Dopuna metodologije — istraživanje na daljinu
+
+Istraživanje se može sprovesti bez putovanja i sastanaka uživo. E-mail upitnik je ravnopravan kanal prikupljanja podataka; telefonski ili onlajn razgovor je opcioni. Učesnicima se omogućava da preskoče pitanja i daju delimične odgovore. Za kontaktiranje, podsetnike, prijem, obradu i zaštitu podataka primenjuje se `REMOTE_RESEARCH_PROTOCOL_SR.md`.
+
+Početni cilj od 12–15 učesnika ostaje eksplorativan, a ne statistički reprezentativan. Samoselekcija učesnika i različit nivo detalja u e-mail odgovorima moraju biti navedeni kao ograničenja. Pre šire distribucije upitnik i operativni tok treba pilotirati sa 1–2 učesnika.
+
+Ova dopuna prilagođava metod prikupljanja podataka; ne menja istraživačke ciljeve niti unapred određuje rezultate.
