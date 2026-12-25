@@ -1,8 +1,8 @@
 # VIŠAK — Functional Requirements Specification
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Date:** 2026-12-25  
-**Status:** Working candidate functional requirements; not finally approved, prioritised, or assigned to an MVP.
+**Status:** Working functional requirements specification, version 0.2; candidate requirements for further validation, without final approval, prioritisation, or MVP assignment.
 
 ## 1. Purpose and basis
 
@@ -100,10 +100,9 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 **Traceability:** F08; S01–S04.
 
 ### FR-017 — Partner discovery and verification
-**Requirement:** The system shall support finding potential recipients, buyers, collectors, operators, and professional service providers.  
-**Acceptance:** partner profiles can include accepted materials, location, quantity conditions, contact, and source; regulated permits are shown as verified only with evidence; unverified partners are not marked approved; latest verification date is visible.  
-**Traceability:** F09, F14; S01, S04.
-
+**Requirement:** The system shall support finding, categorising, and verifying potential recipients, buyers, collectors, operators, laboratories, consultants, service technicians, and other professional service providers.
+**Acceptance:** a partner profile can include role type, accepted materials/services, location and operating territory, quantity and quality conditions, capacity, contact, source, and verification date; regulated permits are marked verified only with appropriate evidence; unverified or outdated data are clearly labelled; a next review date can be set; partner relationships can be recorded in every relevant scenario S01–S06; discovery alone does not constitute approval.
+**Traceability:** F09, F14; S01–S06.
 ### FR-018 — Option comparison
 **Requirement:** The system shall compare feasible options using relevant criteria.  
 **Acceptance:** comparison covers applicable safety, legality, cost, revenue/savings, logistics, timing, capacity, and impact; assumptions and unknowns are shown; ranking is explained; an option that fails a mandatory gate cannot be presented as approved/recommended.  
@@ -129,11 +128,10 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 **Acceptance:** records include date, quantity, unit, recipient/operator, and evidence where available; rejected quantities are separate; handover is not complete without confirmation/evidence; VIŠAK does not physically collect, transport, or process materials.  
 **Traceability:** F11, F12; S01, S04.
 
-### FR-023 — Actual outcomes and finances
-**Requirement:** The system shall record actual quantities, costs, revenue, and estimated benefits separately.  
-**Acceptance:** actual costs/revenue can have supporting evidence; estimated savings remain labelled estimates; planned and actual outcomes can be compared; unknown financial results are not treated as zero.  
+### FR-023 — Actual outcomes, finances, and benefit verification
+**Requirement:** The system shall separately record actual quantities, costs, revenue, achieved savings, and estimated benefits, together with the basis used to calculate them.
+**Acceptance:** actual costs/revenue can be supported by an invoice, quotation, meter reading, or other evidence; estimated benefits remain labelled as estimates; planned, estimated, and achieved outcomes are displayed separately; savings are confirmed only from comparable before/after data, with the baseline, period, production volume and mix, and relevant tariffs/conditions recorded where available; known changes in volume, seasonality, or other factors are disclosed as limitations; unknown financial results are not treated as zero.
 **Traceability:** F04, F12; S01–S06.
-
 ### FR-024 — Reports and indicators
 **Requirement:** The system shall provide views of losses, resources, measures, and outcomes by time and organisational dimensions.  
 **Acceptance:** reports show quantities, costs, causes, and statuses; each indicator has a basis/formula, unit, and period; incomplete or incomparable data trigger warnings; filtering by site, category, and period is possible.  
@@ -144,11 +142,10 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 **Acceptance:** records have category, description, source, and verification date where available; technical conditions link to materials/routes; unverified information is separated; updates do not alter evidence used in past decisions.  
 **Traceability:** F14; S01–S06.
 
-### FR-026 — Confidentiality and data access
-**Requirement:** The system shall manage access to business and personal data by role and approved purpose.  
-**Acceptance:** users access only authorised data; partner contacts are not automatically public; export/sharing is restricted; users can see basic information about what is shared and with whom.  
-**Traceability:** F15; S01–S06.
-
+### FR-026 — Confidentiality, isolation, and data-sharing control
+**Requirement:** The system shall isolate data belonging to different businesses and manage access to business and personal data by role, site, and approved purpose.
+**Acceptance:** a user belonging to one business cannot access another business's data without explicit authorisation; access can be restricted by site and responsibility; sharing a specific data set requires recorded approval by an authorised person and identifies recipient, scope, purpose, and time; users can review active sharing and its history; access/sharing can be revoked and the revocation is recorded; export and public display are restricted; partners and other users receive no automatic access.
+**Traceability:** F01, F15; S01–S06.
 ### FR-027 — External data import and connections
 **Requirement:** The system shall accept external data when an integration is available and authorised.  
 **Acceptance:** imported data retain source and import time; failed/partial imports are visible; basic unit and required-field consistency is checked; manual and imported data can be distinguished.  
@@ -167,20 +164,18 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 **Traceability:** S02; F02, F03, F07.
 
 ### FR-030 — Pastry semi-finished products
-**Requirement:** The system shall maintain separate records for creams, fillings, and other perishable semi-finished products, including composition, allergens, time, and storage conditions.  
-**Acceptance:** different recipes/batches are not automatically combined; reuse is not proposed without relevant data and an approved procedure; missing critical data prevent presentation as safe/approved; surplus frequency and cost can be analysed.  
-**Traceability:** S03; F02, F03, F07.
-
+**Requirement:** The system shall maintain separate records for creams, fillings, and other perishable semi-finished products, including composition, allergens, batch, generation time, time-temperature events, storage conditions, and destination.
+**Acceptance:** different recipes/batches are not automatically combined; relevant times and temperatures for preparation, cooling, storage, exposure, transfer, and reuse are recorded where applicable; interruption or unknown status of controlled conditions is flagged as a critical gap; the system does not invent universal shelf-life or temperature thresholds; reuse is not proposed without relevant data and a current, versioned procedure; the responsible person and approval are recorded; missing critical data prevent an option from being presented as safe/approved; surplus frequency and cost can be analysed.
+**Traceability:** S03; F02, F03, F07, F11.
 ### FR-031 — Packaging and material separation
 **Requirement:** The system shall support material separation by type, cleanliness, contamination, and acceptance conditions.  
 **Acceptance:** main streams are recorded separately; contamination and mixing can be recorded; operator conditions link to the stream; known mismatches with acceptance conditions trigger a warning.  
 **Traceability:** S04; F03, F07, F09.
 
 ### FR-032 — Energy and water analysis
-**Requirement:** The system shall analyse energy and water use in relation to time, production volume, and production mix.  
-**Acceptance:** consumption can be entered from bills or readings; indicators show basis and period; observed deviations are distinguished from confirmed causes; proposed measures show assumptions, possible costs, and need for professional review.  
+**Requirement:** The system shall analyse energy and water use in relation to time, production volume, and production mix, and support verification of the effects of implemented measures.
+**Acceptance:** consumption is entered from bills or readings with source, period, and unit; a baseline is defined before a measure using available comparable periods; before/after comparison shows raw values and normalised indicators by production volume/mix where possible; tariffs, seasonality, operating hours, and known process changes are considered; projected and measured savings are displayed separately; incomplete or incomparable data prevent a claim of confirmed savings; proposed measures show assumptions, costs, and need for professional review.
 **Traceability:** S05; F04, F06, F12.
-
 ### FR-033 — Equipment and breakdown register
 **Requirement:** The system shall record equipment, breakdowns, maintenance, downtime, and related losses.  
 **Acceptance:** failures link to equipment and downtime period; affected products/batches and scrap are recorded; confirmed costs are separate from estimated lost sales; history shows recurrence.  
@@ -191,12 +186,35 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 **Acceptance:** plans, owners, service providers, and outcomes are recorded; delayed/missed maintenance can be flagged; recurrence after intervention can be identified; the system does not diagnose technical faults or approve unsafe repairs.  
 **Traceability:** S06; F05, F06, F11.
 
+### FR-035 — Pooling compatible quantities
+**Requirement:** The system shall support digitally identifying and aligning compatible material quantities from multiple sites or independent businesses to check shared acceptance conditions and potentially enable more viable handling.
+**Acceptance:** pooling is proposed only when material, status, quality, contamination, quantity, packaging, and other relevant conditions are compatible; the origin and quantity of each participant are displayed; recipient/operator minimum quantities, territory, timing, capacity, and acceptance conditions are checked; each participant separately approves data sharing and participation; responsibilities, quantities, and timing are defined; changed conditions trigger re-verification; VIŠAK does not physically collect, transport, store, or assume the legal role of an operator.
+**Traceability:** F09–F11, F15; S04, with possible application to other material streams where justified.
+
+### FR-036 — Economic comparison of equipment interventions
+**Requirement:** The system shall support comparing equipment repair, replacement, and backup-capacity options using available data and quotations.
+**Acceptance:** where available, comparison includes one-off and recurring costs, quotations, estimated remaining service life, expected maintenance, breakdown history and recurrence risk, downtime cost, and consequential losses; assumptions, ranges, and unknowns are visible; scenarios are not presented as technical diagnosis or guarantee; recommendations require qualified service review and approval by the responsible person; actual cost and outcome link to FR-023.
+**Traceability:** F04–F06, F10–F12; S06.
+
+### FR-037 — Reminders and re-verification
+**Requirement:** The system shall support reminders and tasks to re-check data, partners, permits, quotations, acceptance conditions, procedures, and regulatory sources whose currency may expire or change.
+**Acceptance:** a record requiring review can have last and next review dates, an owner, and a status; a reminder is triggered by the recorded due date or a known change event; missed or unsuccessful checks remain open; outdated data are not presented as currently verified; users can defer or close a task with reason and evidence recorded; a reminder does not itself confirm that a permit or rule remains valid.
+**Traceability:** F07, F09, F11, F14; S01–S06.
+
+### FR-038 — Regulatory rule versions and change impact
+**Requirement:** The system shall preserve versions of regulatory sources and rules used in classification, verification, or recommendations, and identify previously active cases that may be affected by new or amended information.
+**Acceptance:** a rule record includes source, relevant provision, publication/effective date, and verification date where known; the earlier version used in a decision remains preserved; source updates do not overwrite the historical basis of a prior decision; the system can flag related active recommendations/cases for re-verification with rationale and source; it does not automatically provide final legal interpretation or claim applicability without professional review.
+**Traceability:** F07, F14; S01–S06.
+
 ## 4. Dependencies and control gates
 
 - FR-010 and FR-011 are prerequisites for relevant recommendations in S01–S04.
 - FR-004 and FR-005 underpin reliable calculations and reports.
 - FR-013 and FR-014 connect records with prevention.
-- FR-017 and FR-018 depend on current, verifiable partner and acceptance-condition data.
+- FR-017 and FR-018 depend on current, verifiable partner and acceptance-condition data; FR-037 supports re-verification.
+- FR-035 requires each participant's consent and compatibility checks before pooling.
+- FR-036 depends on equipment records, quotations, and actual financial outcomes; it does not replace professional diagnosis.
+- FR-038 preserves the historical regulatory basis and links changes to re-verification; FR-012 remains the general source/currency requirement.
 - FR-020 preserves the boundary between system recommendation and business decision.
 - FR-022 and FR-023 distinguish planned execution from actual outcomes.
 
@@ -211,6 +229,8 @@ This version does not define:
 - legal status and availability of each handling route;
 - partner-verification model and frequency;
 - final role matrix;
+- detailed retention, deletion, backup, and incident-response policy;
+- specific reminder timing and mechanisms, which depend on source and record type;
 - non-functional requirements, architecture, technology, or interface;
 - business model.
 
@@ -225,4 +245,4 @@ This version does not define:
 
 ## 7. Proposed next step
 
-Perform a coverage review: verify that every scenario step maps to a requirement, all functional areas F01–F16 have justified coverage, and no duplicates or gaps remain. Then elaborate non-functional requirements and only afterwards begin prioritisation.
+Recheck coverage and testability of version 0.2. Then elaborate non-functional requirements without assuming a technology, architecture, or MVP scope.
