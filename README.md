@@ -23,7 +23,7 @@
 - [Plan istraživanja — SR](docs/RESEARCH_PLAN_SR.md) | [EN](docs/RESEARCH_PLAN_EN.md)
 - [Vodič za intervjue — SR](docs/INTERVIEW_GUIDE_SR.md) | [EN](docs/INTERVIEW_GUIDE_EN.md)
 - [Obrazac pojedinačnog intervjua — SR](docs/INTERVIEW_RECORD_TEMPLATE_SR.md) | [EN](docs/INTERVIEW_RECORD_TEMPLATE_EN.md)
-- [Registar istraživačkih nalaza — SR](docs/RESEARCH_FINDINGS_REGISTER_SR.md) | [EN](docs/RESEARCH_FINDINGS_REGISTER_EN.md)
+- [Registar истраживачких налаза — SR](docs/RESEARCH_FINDINGS_REGISTER_SR.md) | [EN](docs/RESEARCH_FINDINGS_REGISTER_EN.md)
 - [Poziv potencijalnim učesnicima — SR](docs/OUTREACH_EMAIL_SR.md) | [EN](docs/OUTREACH_EMAIL_EN.md)
 - [Upitnik putem e-pošte — SR](docs/EMAIL_QUESTIONNAIRE_SR.md) | [EN](docs/EMAIL_QUESTIONNAIRE_EN.md)
 - [Operativni protokol istraživanja na daljinu — SR](docs/REMOTE_RESEARCH_PROTOCOL_SR.md) | [EN](docs/REMOTE_RESEARCH_PROTOCOL_EN.md)
@@ -31,12 +31,13 @@
 - [Funkcionalna mapa — SR](docs/FUNCTIONAL_MAP_SR.md) | [EN](docs/FUNCTIONAL_MAP_EN.md)
 - [Korisnički scenariji — SR](docs/USER_SCENARIOS_SR.md) | [EN](docs/USER_SCENARIOS_EN.md)
 - [Specifikacija funkcionalnih zahteva — SR](docs/FUNCTIONAL_REQUIREMENTS_SR.md) | [EN](docs/FUNCTIONAL_REQUIREMENTS_EN.md)
+- [Analiza pokrivenosti zahteva — SR](docs/REQUIREMENTS_COVERAGE_REVIEW_SR.md) | [EN](docs/REQUIREMENTS_COVERAGE_REVIEW_EN.md)
 - [Trenutno stanje](PROJECT_STATE.md)
 - [Razvojni dnevnik](DEVELOPMENT_LOG.md)
 - [Dnevnik odluka](DECISION_LOG.md)
 
 ## Status
-Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija i radna specifikacija funkcionalnih zahteva. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
+Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, radna specifikacija funkcionalnih zahteva i početna analiza njihove pokrivenosti. Analiza je pronašla osam oblasti za doradu. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
 
 ## Princip rada
 Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
