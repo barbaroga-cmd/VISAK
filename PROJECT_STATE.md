@@ -14,6 +14,7 @@
 - Six initial end-to-end user scenarios created in Serbian and English.
 - Functional requirements specification refined to version 0.2 in Serbian and English, with 38 candidate requirements (FR-001–FR-038), acceptance criteria, and expanded traceability.
 - Functional requirements coverage review updated to version 0.2 in Serbian and English; all eight findings G-01–G-08 have been addressed at the documentary requirement level.
+- Initial non-functional requirements specification v0.1 created in Serbian and English, with 24 candidate requirements (NFR-001–NFR-024).
 
 ## Confirmed boundaries
 - Digital system only; no physical collection, transport, or processing.
@@ -28,6 +29,7 @@
 - End-to-end user scenarios: docs/USER_SCENARIOS_SR.md and docs/USER_SCENARIOS_EN.md.
 - Functional requirements: docs/FUNCTIONAL_REQUIREMENTS_SR.md and docs/FUNCTIONAL_REQUIREMENTS_EN.md.
 - Requirements coverage review: docs/REQUIREMENTS_COVERAGE_REVIEW_SR.md and docs/REQUIREMENTS_COVERAGE_REVIEW_EN.md.
+- Non-functional requirements: docs/NON_FUNCTIONAL_REQUIREMENTS_SR.md and docs/NON_FUNCTIONAL_REQUIREMENTS_EN.md.
 - Regulatory and safety framework: docs/REGULATORY_AND_SAFETY_FRAMEWORK_SR.md and docs/REGULATORY_AND_SAFETY_FRAMEWORK_EN.md.
 
 ## Coverage review result
@@ -45,9 +47,15 @@
 - No priority, MVP assignment, or implementation approval has been made.
 - A further testability review is needed alongside the non-functional requirements and before any implementation approval.
 
+## Non-functional requirements status
+- 24 candidate requirements (NFR-001–NFR-024) drafted in Serbian and English.
+- Coverage includes business-data isolation, authentication, authorisation, encryption, secrets, event logging, privacy, retention, integrity, backups/recovery, availability, performance, mobile usability, accessibility, localisation, calculation reliability, AI reliability, safe failure, maintainability, integrations, monitoring, cost control, compliance change management, and portability.
+- Numeric targets, technology, architecture, certification, hosting, and MVP remain undecided.
+- This is a working specification, not a security certification or implementation approval.
+
 ## Next priorities
-1. Elaborate non-functional requirements in Serbian and English, without assuming a technology or architecture.
-2. Review functional and non-functional requirement interactions, testability, and quality gates.
+1. Review NFR coverage and testability against FR-001–FR-038, scenarios S01–S06, and the regulatory/safety framework.
+2. Elaborate critical test scenarios and quality gates, especially data isolation, recovery, safe unknown-state handling, mobile usability, and AI reliability.
 3. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
 
 ## Not yet approved
