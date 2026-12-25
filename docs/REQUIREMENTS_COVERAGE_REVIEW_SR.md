@@ -1,8 +1,8 @@
 # VIŠAK — Analiza pokrivenosti funkcionalnih zahteva
 
-**Verzija:** 0.1  
+**Verzija:** 0.2  
 **Datum:** 25.12.2026.  
-**Status:** Završena početna dokumentarna analiza; preporuke za doradu, ne odobrenje implementacije.
+**Status:** Početna analiza i naknadna provera dorade funkcionalnih zahteva 0.2; dokumentarna provera, ne odobrenje implementacije.
 
 ## 1. Svrha i obuhvat
 
@@ -172,3 +172,37 @@ Napomena: široke veze FR-001–FR-027 u ovoj tabeli označavaju zajedničke zah
 ## 11. Предложени следећи корак
 
 Унети оправдане измене у спецификацију функционалних захтева као верзију 0.2, задржати стабилне ID-еве постојећих захтева, додати нове ID-еве само за стварно нове способности и поново проверити траг порекла и критеријуме прихватања. Након тога прећи на засебну спецификацију нефункционалних захтева.
+
+
+## 10. Naknadna provera nakon funkcionalnih zahteva 0.2
+
+Doradom specifikacije `FUNCTIONAL_REQUIREMENTS_SR.md` verzije 0.2 obrađeno je svih osam nalaza G-01–G-08 iz ove analize. Postojeći ID-jevi FR-001–FR-034 su sačuvani; dodati su FR-035–FR-038.
+
+| Nalaz | Obrada u verziji 0.2 | Status dokumentarne pokrivenosti |
+|---|---|---|
+| G-01 Udruživanje količina | Novi FR-035 | Obrađeno; grupisanje je uslovljeno kompatibilnošću i zasebnim odobrenjem učesnika |
+| G-02 Ekonomika intervencija na opremi | Novi FR-036 | Obrađeno; poređenje ne zamenjuje stručnu dijagnozu |
+| G-03 Podsetnici i ponovna provera | Novi FR-037 | Obrađeno; rokovi i mehanizam podsetnika ostaju predmet kasnije razrade |
+| G-04 Izolacija podataka i deljenje | Proširen FR-026 | Obrađeno na nivou funkcionalnog zahteva; tehničke i organizacione kontrole zahtevaju NFR razradu |
+| G-05 Potvrda ušteda energije i vode | Prošireni FR-023 i FR-032 | Obrađeno; validnost zavisi od kvaliteta i uporedivosti stvarnih podataka |
+| G-06 Partneri u svim scenarijima | Proširen FR-017 na S01–S06 | Obrađeno; tipovi partnera su eksplicitnije razdvojeni |
+| G-07 Verzije regulatornih pravila | Novi FR-038 | Obrađeno; nije automatsko pravno tumačenje |
+| G-08 Kvarljivi poluproizvodi | Proširen FR-030 | Obrađeno; bez univerzalnih rokova/temperatura i uz odgovorno lice i verzionisanu proceduru |
+
+### Provera strukture i sledljivosti
+
+- Specifikacija sadrži 38 kandidatskih zahteva: FR-001–FR-038.
+- Postojeći ID-jevi FR-001–FR-034 nisu promenjeni.
+- Novi zahtevi imaju veze sa relevantnim funkcionalnim oblastima i scenarijima.
+- FR-017 sada eksplicitno pokriva partnerske uloge u scenarijima S01–S06.
+- FR-035 zahteva proveru kompatibilnosti i odobrenje svakog učesnika; ne prenosi fizičku logistiku na VIŠAK.
+- FR-036 zadržava tehničku dijagnostiku i odobrenje popravke kod kvalifikovanih lica.
+- FR-026 postavlja funkcionalnu granicu izolacije poslovnih podataka i kontrolisanog deljenja; konkretni mehanizmi, zadržavanje, brisanje, rezervne kopije i incidenti pripadaju daljoj NFR razradi.
+- FR-023 i FR-032 razlikuju procenjene, projektovane i izmerene koristi i zahtevaju osnovu za poređenje pre/posle.
+- FR-030 zahteva relevantne vremensko-temperaturne događaje, evidenciju prekida, odgovorno lice i verziju procedure; konkretni pragovi moraju poticati iz važećih stručnih/procesnih izvora.
+
+### Preostala ograničenja
+
+Ova provera potvrđuje da su identifikovane praznine adresirane u tekstu zahteva, ali ne potvrđuje da su zahtevi validirani u stvarnim pekarama, tehnički implementabilni u odabranoj arhitekturi ili pravno dovoljni. NFR specifikacija treba posebno da razradi bezbednost, privatnost, izolaciju podataka, dostupnost, performanse, pouzdanost, rezervne kopije, oporavak, pristupačnost, održavanje i interoperabilnost.
+
+**Zaključak:** verzija 0.2 ima potpuniju dokumentarnu pokrivenost nalaza G-01–G-08 i predstavlja bolju osnovu za razradu nefunkcionalnih zahteva. Nije odobrenje za implementaciju niti potvrda tržišne ili terenske validnosti.
