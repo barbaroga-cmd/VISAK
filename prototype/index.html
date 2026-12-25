@@ -14,7 +14,7 @@ main{padding-bottom:40px}.grid{display:grid;grid-template-columns:repeat(3,1fr);
 <main class="wrap">
 <nav><button class="active" data-tab="overview">Pregled</button><button data-tab="add">Unesi gubitak</button><button data-tab="records">Evidencija</button></nav>
 <section id="overview">
-<div class="grid section"><div class="metric"><small>Ukupna vrednost gubitaka</small><strong id="total">0 RSD</strong><em>za izabrani period</em></div><div class="metric"><small>Evidentirana količina</small><strong id="qty">0 kg</strong><em>ukupno</em></div><div class="metric"><small>Broj zapisa</small><strong id="count">0</strong><em>unetih događaja</em></div></div>
+<div class="grid section"><div class="metric"><small>Ukupna vrednost gubitaka</small><strong id="total">0 RSD</strong><em>na osnovu unetih jediničnih troškova</em></div><div class="metric"><small>Evidentirana količina</small><strong id="qty">0 kg</strong><em>ukupno</em></div><div class="metric"><small>Broj zapisa</small><strong id="count">0</strong><em>unetih događaja</em></div></div>
 <div class="panel section"><h3>Gde je finansijski gubitak najveći?</h3><div id="breakdown" class="empty">Još nema podataka. Unesi prvi gubitak da bi analiza počela.</div></div>
 <div class="panel section"><h3>Šta prvo proveriti</h3><div id="insight" class="sub">Kada uneseš nekoliko zapisa, ovde će se pojaviti jednostavni signali iz tvoje evidencije.</div></div>
 <div class="note">Obračun vrednosti koristi unesenu količinu i jedinični trošak. Ovo je evidencioni prototip, ne računovodstveni ili bezbednosni sistem.</div>
@@ -40,19 +40,19 @@ const $=id=>document.getElementById(id);const money=n=>new Intl.NumberFormat("sr
 $("date").value=new Date().toISOString().slice(0,10);
 function save(){localStorage.setItem(KEY,JSON.stringify(records));render()}
 function render(){
- const total=records.reduce((s,r)=>s+r.value,0),qty=records.reduce((s,r)=>s+(r.unit==="kg"?r.qty:0),0);
+ const priced=records.filter(r=>r.value!==null),total=priced.reduce((s,r)=>s+r.value,0),qty=records.reduce((s,r)=>s+(r.unit==="kg"?r.qty:0),0);
  $("total").textContent=money(total);$("qty").textContent=num(qty)+" kg";$("count").textContent=records.length;
- const sums={};records.forEach(r=>sums[r.category]=(sums[r.category]||0)+r.value);
+ const sums={};priced.forEach(r=>sums[r.category]=(sums[r.category]||0)+r.value);
  const sorted=Object.entries(sums).sort((a,b)=>b[1]-a[1]);const max=sorted[0]?.[1]||0;
  $("breakdown").innerHTML=sorted.length?sorted.map(([k,v])=>'<div class="barrow"><span>'+esc(k)+'</span><div class="track"><div class="fill" style="width:'+(max?Math.max(2,v/max*100):0)+'%"></div></div><b>'+money(v)+'</b></div>').join(""):'<div class="empty">Još nema podataka. Unesi prvi gubitak da bi analiza počela.</div>';
- const top=sorted[0];let insight="Unesi nekoliko zapisa da bismo mogli da izdvojimo najveće izvore gubitaka.";
+ const top=sorted[0];let insight=records.length&&!priced.length?"Zapisi postoje, ali nijedan nema unet jedinični trošak. Dodaj cenu/trošak da bi finansijsko poređenje bilo moguće.":"Unesi nekoliko zapisa da bismo mogli da izdvojimo najveće izvore gubitaka.";
  if(top){const n=records.filter(r=>r.category===top[0]).length;insight="Najveća evidentirana kategorija je „"+top[0]+"“ sa "+money(top[1])+". U toj kategoriji ima "+n+" zapisa. Proveri da li se uzrok ponavlja i da li postoji mera prevencije.";const causes={};records.filter(r=>r.category===top[0]).forEach(r=>causes[r.cause]=(causes[r.cause]||0)+1);const c=Object.entries(causes).sort((a,b)=>b[1]-a[1])[0];if(c&&c[0]!=="Nepoznato")insight+=" Najčešće uneti uzrok: "+c[0]+"."}
  $("insight").textContent=insight;
  $("recordsList").innerHTML=records.length?records.slice().reverse().map(r=>'<div class="item"><div><strong>'+esc(r.name||r.category)+'</strong><small>'+esc(r.date)+' · '+esc(r.category)+' · '+esc(r.cause)+' · '+esc(r.status)+'</small></div><div class="amount"><strong>'+num(r.qty)+' '+esc(r.unit)+'</strong><small>'+money(r.value)+'</small></div></div>').join(""):'<div class="empty">Nema unetih zapisa.</div>';
 }
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));["overview","add","records"].forEach(t=>$(t).classList.toggle("hidden",t!==b.dataset.tab))}));
-$("entry").addEventListener("submit",e=>{e.preventDefault();const qty=Number($("quantity").value),cost=Number($("cost").value||0);if(!(qty>0))return;records.push({id:Date.now(),date:$("date").value,category:$("category").value,name:$("name").value.trim(),qty,unit:$("unit").value,cost,value:qty*cost,cause:$("cause").value,status:$("status").value,notes:$("notes").value.trim()});save();e.target.reset();$("date").value=new Date().toISOString().slice(0,10);document.querySelector('[data-tab="overview"]').click()});
+$("entry").addEventListener("submit",e=>{e.preventDefault();const qty=Number($("quantity").value),cost=Number($("cost").value||0);if(!(qty>0))return;records.push({id:Date.now(),date:$("date").value,category:$("category").value,name:$("name").value.trim(),qty,unit:$("unit").value,cost,value:$("cost").value.trim()===""?null:qty*cost,cause:$("cause").value,status:$("status").value,notes:$("notes").value.trim()});save();e.target.reset();$("date").value=new Date().toISOString().slice(0,10);document.querySelector('[data-tab="overview"]').click()});
 $("export").onclick=()=>{if(!records.length)return;const cols=["date","category","name","qty","unit","cost","value","cause","status","notes"];const csv=[cols.join(";"),...records.map(r=>cols.map(k=>'"'+String(r[k]??"").replace(/"/g,'""')+'"').join(";"))].join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));a.download="visak-evidencija.csv";a.click();URL.revokeObjectURL(a.href)};
 $("clear").onclick=()=>{if(confirm("Obrisati sve zapise sa ovog uređaja? Ova radnja se ne može poništiti.")){records=[];save()}};
 render();
