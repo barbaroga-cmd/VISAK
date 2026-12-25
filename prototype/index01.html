@@ -126,7 +126,6 @@ $("captureBtn").onclick=()=>$("camera").click();$("camera").onchange=e=>{const f
 $("scanBtn").onclick=async()=>{if("BarcodeDetector"in window){try{const det=new BarcodeDetector({formats:["ean_13","ean_8","upc_a","upc_e","qr_code","code_128"]});const input=document.createElement("input");input.type="file";input.accept="image/*";input.capture="environment";input.onchange=async()=>{if(!input.files[0])return;const bmp=await createImageBitmap(input.files[0]);const found=await det.detect(bmp);alert(found.length?"Kod: "+found[0].rawValue:"Kod nije prepoznat. Unesi stavku ručno.");};input.click()}catch(e){alert("Skeniranje nije dostupno u ovom pregledaču. Možeš uneti stavku ručno.")}}else{const code=prompt("Unesi ili očitaj barkod broj (skeniranje zavisi od podrške pregledača):");if(code)alert("Očitani kod: "+code+". Povezivanje barkoda sa katalogom biće sledeći korak.")}};
 document.querySelectorAll(".nav button[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;$("entryView").classList.toggle("hidden",view!=="entry");$("historyView").classList.toggle("hidden",view!=="history");$("sticky").classList.toggle("hidden",view!=="entry");$("mainTabs").classList.toggle("hidden",view!=="entry");document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x===b));if(view==="history")showHistory()});
 $("summaryBtn").onclick=()=>alert("Pregled analitike biće zasebna celina. Ovaj prototip prikazuje unos i istoriju po segmentima.");
-render();
 
 
 const categories=[
@@ -193,6 +192,7 @@ function tabContent(tab,p){if(tab==="opportunities")return ideasMarkup(knowledge
 $("detailMain").addEventListener("click",e=>{let b=e.target.closest("[data-tab]");if(!b)return;document.querySelectorAll(".detailtab").forEach(x=>x.classList.toggle("active",x===b));let p=categories.flatMap(c=>c.products).find(x=>x.id===state.selected);$("detailContent").innerHTML=tabContent(b.dataset.tab,p)});
 $("closeSheet").onclick=closeCategory;$("categoryOverlay").addEventListener("click",e=>{if(e.target===$("categoryOverlay"))closeCategory()});$("backDetail").onclick=()=>{$("detail").classList.remove("show")};$("saveCounts").onclick=()=>{let c=categories.find(x=>x.id===state.activeCategory);let entries=c.products.filter(p=>(state.counts[p.id]||0)>0);if(!entries.length){closeCategory();return}let old=[];try{old=JSON.parse(localStorage.getItem("visak-radni-counts")||"[]")}catch(e){}old.push({date:new Date().toISOString(),category:c.name,items:entries.map(p=>({name:p.name,quantity:state.counts[p.id],unit:p.unit}))});localStorage.setItem("visak-radni-counts",JSON.stringify(old));entries.forEach(p=>state.counts[p.id]=0);renderProducts(c);alert("Količine su sačuvane na ovom uređaju.");};
 renderCategories();
+render();
 
 function saveCategoryCounts(){
  const rows=categories.flatMap(c=>c.products.filter(p=>(state.counts[p.id]||0)>0).map(p=>({name:p.name,qty:state.counts[p.id],unit:p.unit,reason:reason,category:c.name})));
