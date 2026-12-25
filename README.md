@@ -33,12 +33,13 @@
 - [Specifikacija funkcionalnih zahteva — SR](docs/FUNCTIONAL_REQUIREMENTS_SR.md) | [EN](docs/FUNCTIONAL_REQUIREMENTS_EN.md)
 - [Analiza pokrivenosti zahteva — SR](docs/REQUIREMENTS_COVERAGE_REVIEW_SR.md) | [EN](docs/REQUIREMENTS_COVERAGE_REVIEW_EN.md)
 - [Specifikacija nefunkcionalnih zahteva — SR](docs/NON_FUNCTIONAL_REQUIREMENTS_SR.md) | [EN](docs/NON_FUNCTIONAL_REQUIREMENTS_EN.md)
+- [Analiza pokrivenosti nefunkcionalnih zahteva — SR](docs/NFR_COVERAGE_REVIEW_SR.md) | [EN](docs/NFR_COVERAGE_REVIEW_EN.md)
 - [Trenutno stanje](PROJECT_STATE.md)
 - [Razvojni dnevnik](DEVELOPMENT_LOG.md)
 - [Dnevnik odluka](DECISION_LOG.md)
 
 ## Status
-Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti, kao i početna specifikacija nefunkcionalnih zahteva verzije 0.1 na srpskom i engleskom. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
+Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti, kao i početna specifikacija nefunkcionalnih zahteva verzije 0.1 na srpskom i engleskom, uz analizu njene pokrivenosti funkcionalnih zahteva, scenarija i regulatornih kontrola. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
 
 ## Princip rada
 Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
