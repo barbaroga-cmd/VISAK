@@ -17,3 +17,12 @@
 - The record template separates participant statements, direct observations, reviewed documents/data, researcher interpretations, and hypotheses.
 - The findings register defines evidence-status labels, source traceability, segment comparison, qualitative prioritization, and separate verification of operational/legal claims.
 - No interviews have been conducted; these documents are research preparation, not research findings.
+
+
+## 2026-12-25 — Remote research participation materials
+- Added `docs/OUTREACH_EMAIL_SR.md` and `docs/OUTREACH_EMAIL_EN.md`.
+- Added `docs/EMAIL_QUESTIONNAIRE_SR.md` and `docs/EMAIL_QUESTIONNAIRE_EN.md`.
+- Updated README with links to all four documents.
+- Updated the research approach to offer email responses as a primary participation route, with optional phone/online conversations.
+- Questionnaire is a 10-question working draft; it allows partial answers and approximate figures where exact records are unavailable.
+- Documents have not yet been pilot-tested. No field responses have been collected.
