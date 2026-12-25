@@ -26,3 +26,10 @@
 - Updated the research approach to offer email responses as a primary participation route, with optional phone/online conversations.
 - Questionnaire is a 10-question working draft; it allows partial answers and approximate figures where exact records are unavailable.
 - Documents have not yet been pilot-tested. No field responses have been collected.
+
+
+## 2026-12-25 — Remote research methodology
+- Added bilingual `REMOTE_RESEARCH_PROTOCOL` documents.
+- Updated both research plans to recognise email questionnaires as an equal participation method and conversations as optional.
+- Defined response statuses, limited reminders, partial-response handling, respondent IDs, separation of contact details from research records, evidence classification and quality limitations.
+- No real-world pilot or fieldwork has been conducted.
