@@ -125,7 +125,7 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 
 ### FR-022 — Handover and execution
 **Requirement:** The system shall record execution of an approved route and actual material handover to an external participant.  
-**Acceptance:** records include date, quantity, unit, recipient/operator, and evidence where available; rejected quantities are separate; handover is not complete without confirmation/evidence; VIŠAK does not physically collect, transport, or process materials.  
+**Acceptance:** records include date, quantity, unit, recipient/operator, and evidence where available; rejected quantities are separate; a handover event may be recorded as reported/unverified, but it is shown as a confirmed handover only when appropriate confirmation or evidence exists; the status and provenance of confirmation are visible; VIŠAK does not physically collect, transport, or process materials.
 **Traceability:** F11, F12; S01, S04.
 
 ### FR-023 — Actual outcomes, finances, and benefit verification
@@ -188,7 +188,7 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 
 ### FR-035 — Pooling compatible quantities
 **Requirement:** The system shall support digitally identifying and aligning compatible material quantities from multiple sites or independent businesses to check shared acceptance conditions and potentially enable more viable handling.
-**Acceptance:** pooling is proposed only when material, status, quality, contamination, quantity, packaging, and other relevant conditions are compatible; the origin and quantity of each participant are displayed; recipient/operator minimum quantities, territory, timing, capacity, and acceptance conditions are checked; each participant separately approves data sharing and participation; responsibilities, quantities, and timing are defined; changed conditions trigger re-verification; VIŠAK does not physically collect, transport, store, or assume the legal role of an operator.
+**Acceptance:** pooling is proposed only when material, status, quality, contamination, quantity, packaging, and other relevant conditions are compatible; recipient/operator minimum quantities, territory, timing, capacity, and acceptance conditions are checked; each participant separately approves the specific data scope to be shared and its participation; information about an individual participant's origin and quantity is visible only to that participant and other explicitly authorised persons; other participants receive only the information necessary for the agreed purpose, preferably in aggregated form; participants define their own quantities, timing, and responsibilities; changed conditions trigger re-verification and, where the agreed scope changes, renewed approval; VIŠAK does not physically collect, transport, store, take ownership of materials, assume participants' contractual responsibilities, or act as a legally regulated operator.
 **Traceability:** F09–F11, F15; S04, with possible application to other material streams where justified.
 
 ### FR-036 — Economic comparison of equipment interventions
@@ -198,7 +198,7 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 
 ### FR-037 — Reminders and re-verification
 **Requirement:** The system shall support reminders and tasks to re-check data, partners, permits, quotations, acceptance conditions, procedures, and regulatory sources whose currency may expire or change.
-**Acceptance:** a record requiring review can have last and next review dates, an owner, and a status; a reminder is triggered by the recorded due date or a known change event; missed or unsuccessful checks remain open; outdated data are not presented as currently verified; users can defer or close a task with reason and evidence recorded; a reminder does not itself confirm that a permit or rule remains valid.
+**Acceptance:** a record requiring review can have last and next review dates, an owner, and a status; a reminder is triggered by the recorded due date or a change that the system has actually received or reliably registered; continuous monitoring of all external sources or automatic detection of every change is not assumed; missed or unsuccessful checks remain open; outdated data are not presented as currently verified; users can defer or close a task with reason and evidence recorded; a reminder does not itself confirm that a permit or rule remains valid.
 **Traceability:** F07, F09, F11, F14; S01–S06.
 
 ### FR-038 — Regulatory rule versions and change impact
