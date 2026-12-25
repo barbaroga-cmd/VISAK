@@ -78,3 +78,12 @@
 - No technology, architecture, hosting provider, certification, MVP, or production implementation was selected or approved.
 - Updated README and PROJECT_STATE.
 - The NFR specification remains a working candidate and requires coverage, testability, and joint functional/non-functional review.
+
+
+## 2026-12-25 — Non-functional requirements coverage review
+- Created docs/NFR_COVERAGE_REVIEW_SR.md and docs/NFR_COVERAGE_REVIEW_EN.md.
+- Reviewed NFR-001–NFR-024 against FR-001–FR-038, scenarios S01–S06, capability areas F01–F16, and the regulatory/safety framework.
+- Confirmed that the main non-functional quality domains are represented; no major new requirement category or direct duplicate is currently indicated.
+- Recorded 11 refinement findings NFR-C01–NFR-C11 covering cross-business aggregation privacy, significant-event history, security incidents, import/retry integrity, backup and recovery scope, AI-process security, mobile interruption handling, data lifecycle, practical accessibility, decision traceability, and verification evidence.
+- Recommended refining existing NFR IDs for version 0.2 rather than expanding the list without need.
+- Updated README and PROJECT_STATE. The review remains documentary and does not establish legal compliance, security, field validity, or technical feasibility.
