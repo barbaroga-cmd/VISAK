@@ -186,11 +186,10 @@ Acceptance criteria define what must be verifiable without prescribing a technic
 **Acceptance:** plans, owners, service providers, and outcomes are recorded; delayed/missed maintenance can be flagged; recurrence after intervention can be identified; the system does not diagnose technical faults or approve unsafe repairs.  
 **Traceability:** S06; F05, F06, F11.
 
-### FR-035 — Pooling compatible quantities
-**Requirement:** The system shall support digitally identifying and aligning compatible material quantities from multiple sites or independent businesses to check shared acceptance conditions and potentially enable more viable handling.
-**Acceptance:** pooling is proposed only when material, status, quality, contamination, quantity, packaging, and other relevant conditions are compatible; recipient/operator minimum quantities, territory, timing, capacity, and acceptance conditions are checked; each participant separately approves the specific data scope to be shared and its participation; information about an individual participant's origin and quantity is visible only to that participant and other explicitly authorised persons; other participants receive only the information necessary for the agreed purpose, preferably in aggregated form; participants define their own quantities, timing, and responsibilities; changed conditions trigger re-verification and, where the agreed scope changes, renewed approval; VIŠAK does not physically collect, transport, store, take ownership of materials, assume participants' contractual responsibilities, or act as a legally regulated operator.
-**Traceability:** F09–F11, F15; S04, with possible application to other material streams where justified.
-
+### FR-035 — Analysis across locations within the same business
+**Requirement:** The system may consolidate and compare loss and resource data across locations belonging to the same business entity and account, where this view is useful for managing that business.
+**Acceptance:** data are consolidated only within the same business entity; each location remains separately viewable; aggregate indicators use comparable units and periods; users can exclude locations or categories that are not comparable; independent business entities cannot be connected, pooled, or exchange data through this function.
+**Traceability:** F01, F04, F13, F15; S01–S06.
 ### FR-036 — Economic comparison of equipment interventions
 **Requirement:** The system shall support comparing equipment repair, replacement, and backup-capacity options using available data and quotations.
 **Acceptance:** where available, comparison includes one-off and recurring costs, quotations, estimated remaining service life, expected maintenance, breakdown history and recurrence risk, downtime cost, and consequential losses; assumptions, ranges, and unknowns are visible; scenarios are not presented as technical diagnosis or guarantee; recommendations require qualified service review and approval by the responsible person; actual cost and outcome link to FR-023.
