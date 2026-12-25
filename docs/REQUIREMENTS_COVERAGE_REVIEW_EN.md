@@ -1,8 +1,8 @@
 # VIŠAK — Functional Requirements Coverage Review
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Date:** 2026-12-25  
-**Status:** Initial documentary review completed; recommendations for refinement, not implementation approval.
+**Status:** Initial review and follow-up assessment of functional requirements v0.2; documentary review, not implementation approval.
 
 ## 1. Purpose and scope
 
@@ -172,3 +172,37 @@ This review does not decide:
 ## 11. Proposed next step
 
 Apply justified changes to the functional requirements specification as version 0.2, retain stable IDs for existing requirements, add new IDs only for genuinely new capabilities, and repeat traceability and acceptance-criteria checks. Then proceed to a separate non-functional requirements specification.
+
+
+## 10. Follow-up assessment after functional requirements v0.2
+
+The refinement of `FUNCTIONAL_REQUIREMENTS_EN.md` version 0.2 addresses all eight findings G-01–G-08 from this review. Existing IDs FR-001–FR-034 were preserved; FR-035–FR-038 were added.
+
+| Finding | Version 0.2 treatment | Documentary coverage status |
+|---|---|---|
+| G-01 Pooling quantities | New FR-035 | Addressed; pooling requires compatibility and separate participant approval |
+| G-02 Equipment intervention economics | New FR-036 | Addressed; comparison does not replace professional diagnosis |
+| G-03 Reminders and re-verification | New FR-037 | Addressed; exact reminder timing/mechanism remains for later elaboration |
+| G-04 Data isolation and sharing | FR-026 expanded | Addressed at functional-requirement level; technical and organisational controls require NFR elaboration |
+| G-05 Energy/water savings verification | FR-023 and FR-032 expanded | Addressed; validity depends on quality and comparability of actual data |
+| G-06 Partners across scenarios | FR-017 expanded to S01–S06 | Addressed; partner roles are more explicitly differentiated |
+| G-07 Regulatory rule versions | New FR-038 | Addressed; this is not automated legal interpretation |
+| G-08 Perishable semi-finished products | FR-030 expanded | Addressed; no universal shelf-life/temperature values, with responsible-person approval and versioned procedure |
+
+### Structure and traceability checks
+
+- The specification contains 38 candidate requirements: FR-001–FR-038.
+- Existing IDs FR-001–FR-034 have not been changed.
+- New requirements trace to relevant functional areas and scenarios.
+- FR-017 now explicitly covers partner roles in scenarios S01–S06.
+- FR-035 requires compatibility checks and approval from every participant; it does not transfer physical logistics to VIŠAK.
+- FR-036 keeps technical diagnosis and repair approval with qualified personnel.
+- FR-026 establishes the functional boundary for business-data isolation and controlled sharing; concrete mechanisms, retention, deletion, backups, and incident handling belong in subsequent NFR elaboration.
+- FR-023 and FR-032 distinguish estimated, projected, and measured benefits and require a basis for before/after comparison.
+- FR-030 requires relevant time-temperature events, interruption records, a responsible person, and a procedure version; specific thresholds must come from valid professional/process sources.
+
+### Remaining limitations
+
+This review confirms that the identified gaps have been addressed in the requirement text. It does not confirm that the requirements have been validated in real bakeries, are implementable in a selected architecture, or are legally sufficient. The NFR specification must separately elaborate security, privacy, data isolation, availability, performance, reliability, backups, recovery, accessibility, maintainability, and interoperability.
+
+**Conclusion:** Version 0.2 provides more complete documentary coverage of findings G-01–G-08 and is a stronger basis for elaborating non-functional requirements. It is not implementation approval or evidence of market/field validation.
