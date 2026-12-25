@@ -37,7 +37,7 @@
 - [Dnevnik odluka](DECISION_LOG.md)
 
 ## Status
-Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, radna specifikacija funkcionalnih zahteva i početna analiza njihove pokrivenosti. Analiza je pronašla osam oblasti za doradu. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
+Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti. Osam ranije identifikovanih oblasti za doradu obrađeno je u verziji 0.2. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
 
 ## Princip rada
 Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
