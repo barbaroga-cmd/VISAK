@@ -125,7 +125,7 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 
 ### FR-022 — Предаја и реализација
 **Zahtev:** Систем евидентира реализацију одобреног поступања и стварну предају материјала спољном учеснику.  
-**Prihvatanje:** запис садржи датум, количину, јединицу, примаоца/оператера и доказ када је доступан; одбијена количина се бележи одвојено; предаја није завршена без потврде/доказа; VIŠAK не обавља физичко сакупљање, транспорт или прераду.  
+**Prihvatanje:** запис садржи датум, количину, јединицу, примаоца/оператера и доказ када је доступан; одбијена количина се бележи одвојено; догађај предаје може бити евидентиран као пријављен/непотврђен, али се као потврђена предаја приказује тек када постоји одговарајућа потврда или доказ; статус и порекло потврде су видљиви; VIŠAK не обавља физичко сакупљање, транспорт или прераду.
 **Veza:** F11, F12; S01, S04.
 
 ### FR-023 — Stvarni ishodi, finansije i potvrda koristi
@@ -189,7 +189,7 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 
 ### FR-035 — Grupisanje kompatibilnih količina
 **Zahtev:** Sistem omogućava digitalno prepoznavanje i usaglašavanje kompatibilnih količina materijala iz više lokacija ili nezavisnih poslovnih subjekata radi provere zajedničkih uslova prihvata i potencijalno održivije realizacije.
-**Prihvatanje:** grupisanje se predlaže samo kada su materijal, status, kvalitet, kontaminacija, količina, pakovanje i drugi relevantni uslovi kompatibilni; prikazuju se poreklo i količina svakog učesnika; sistem proverava minimalne količine, teritoriju, rokove, kapacitet i uslove primaoca/operatera; svaki učesnik zasebno odobrava deljenje podataka i učešće; definišu se odgovornosti, količine i termini; promena uslova pokreće novu proveru; VIŠAK ne preuzima fizičko sakupljanje, transport, skladištenje ili pravnu ulogu operatera.
+**Prihvatanje:** grupisanje se predlaže samo kada su materijal, status, kvalitet, kontaminacija, količina, pakovanje i drugi relevantni uslovi kompatibilni; sistem proverava minimalne količine, teritoriju, rokove, kapacitet i uslove primaoca/operatera; svaki učesnik zasebno odobrava konkretan obim podataka koji se deli i svoje učešće; podaci o pojedinačnom poreklu i količini dostupni su samo učesniku na koga se odnose i drugim izričito ovlašćenim licima; ostali učesnici dobijaju samo podatke neophodne za dogovorenu svrhu, po mogućstvu u zbirnom obliku; definišu se količine, termini i odgovornosti samih učesnika; promena uslova pokreće novu proveru i, kada menja договорени обим, ново одобрење; VIŠAK не преузима физичко сакупљање, транспорт, складиштење, власништво над материјалом, уговорну одговорност учесника нити правну улогу оператера.
 **Veza:** F09–F11, F15; S04, uz moguću primenu na druge materijalne tokove kada je opravdano.
 
 ### FR-036 — Ekonomsko poređenje intervencija na opremi
@@ -199,7 +199,7 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 
 ### FR-037 — Podsetnici i ponovna provera
 **Zahtev:** Sistem podržava podsetnike i zadatke za ponovnu proveru podataka, partnera, dozvola, ponuda, uslova prihvata, procedura i regulatornih izvora čija aktuelnost može da istekne ili se promeni.
-**Prihvatanje:** zapis koji zahteva proveru može imati datum poslednje i sledeće provere, odgovorno lice i status; podsetnik se aktivira prema evidentiranom roku ili poznatom događaju promene; propuštena ili neuspešna provera prikazuje se kao otvorena; zastareo podatak ne prikazuje se kao aktuelno potvrđen; korisnik može odložiti ili zatvoriti zadatak uz beleženje razloga i dokaza; podsetnik sam po sebi ne potvrđuje važenje dozvole ili pravila.
+**Prihvatanje:** zapis koji zahteva proveru može imati datum poslednje i sledeće provere, odgovorno lice i status; podsetnik se aktivira prema evidentiranom roku ili promeni koju je sistem stvarno primio ili pouzdano registrovao; ne podrazumeva se neprekidno praćenje svih spoljnih izvora niti automatsko otkrivanje svake promene; propuštena ili neuspešna provera prikazuje se kao otvorena; zastareo podatak ne prikazuje se kao aktuelno potvrđen; korisnik može odložiti ili zatvoriti zadatak uz beleženje razloga i dokaza; podsetnik sam po sebi ne potvrđuje važenje dozvole или правила.
 **Veza:** F07, F09, F11, F14; S01–S06.
 
 ### FR-038 — Verzije regulatornih pravila i uticaj promena
