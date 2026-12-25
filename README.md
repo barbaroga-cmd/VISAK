@@ -21,12 +21,13 @@
 - [Koncept proizvoda — SR](docs/PRODUCT_CONCEPT_SR.md) | [EN](docs/PRODUCT_CONCEPT_EN.md)
 - [Upravljanje projektom — SR](docs/GOVERNANCE_SR.md) | [EN](docs/GOVERNANCE_EN.md)
 - [Plan istraživanja — SR](docs/RESEARCH_PLAN_SR.md) | [EN](docs/RESEARCH_PLAN_EN.md)
+- [Vodič za intervjue — SR](docs/INTERVIEW_GUIDE_SR.md) | [EN](docs/INTERVIEW_GUIDE_EN.md)
 - [Trenutno stanje](PROJECT_STATE.md)
 - [Razvojni dnevnik](DEVELOPMENT_LOG.md)
 - [Dnevnik odluka](DECISION_LOG.md)
 
 ## Status
-Rana konceptualna i istraživačka faza. Tržišna potreba, spremnost na plaćanje i operativni uslovi još nisu potvrđeni direktnim razgovorima i pilotom. MVP i tehnološka platforma nisu odobreni.
+Rana konceptualna i istraživačka faza. Tržišna potreba, spremnost na plaćanje i operativni uslovi još nisu potvrđeni direktnim razgovorima i pilotom. Istraživački plan i vodič za intervjue su pripremljeni; intervjui nisu sprovedeni. MVP i tehnološka platforma nisu odobreni.
 
 ## Princip rada
 Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
