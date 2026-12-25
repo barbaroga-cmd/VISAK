@@ -1,8 +1,8 @@
 # VIŠAK — Specifikacija funkcionalnih zahteva
 
-**Verzija:** 0.1  
+**Verzija:** 0.2  
 **Datum:** 25.12.2026.  
-**Status:** Radni kandidati za funkcionalne zahteve; nisu konačno odobreni, prioritizovani niti dodeljeni MVP-u.
+**Status:** Radna specifikacija funkcionalnih zahteva, verzija 0.2; kandidatski zahtevi za dalju validaciju, bez konačnog odobrenja, prioritizacije ili dodele MVP-u.
 
 ## 1. Svrha i основа
 
@@ -100,10 +100,9 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 **Veza:** F08; S01–S04.
 
 ### FR-017 — Pronalaženje i provera partnera
-**Zahtev:** Sistem omogućava pronalaženje potencijalnih primalaca, kupaca, sakupljača, operatera i stručnih pružalaca usluga.  
-**Prihvatanje:** profil partnera može sadržati prihvatljive materijale, lokaciju, količinske uslove, kontakt i izvor; dozvole za regulisanu delatnost prikazuju se kao proverene samo uz dokaz; neproveren partner nije označen kao odobren; datum poslednje provere je vidljiv.  
-**Veza:** F09, F14; S01, S04.
-
+**Zahtev:** Sistem omogućava pronalaženje, kategorizaciju i proveru potencijalnih primalaca, kupaca, sakupljača, operatera, laboratorija, konsultanata, servisera i drugih stručnih pružalaca usluga.
+**Prihvatanje:** profil partnera može sadržati tip uloge, prihvatljive materijale/usluge, lokaciju i teritoriju rada, količinske i kvalitativne uslove, kapacitet, kontakt, izvor i datum provere; regulisane dozvole prikazuju se kao proverene samo uz odgovarajući dokaz; neproveren ili zastareo podatak jasno je označen; datum sledeće provere može se odrediti; veza sa partnerom može se evidentirati u svakom relevantnom scenariju S01–S06; partner nije automatski odobren samo zato što je pronađen.
+**Veza:** F09, F14; S01–S06.
 ### FR-018 — Poređenje opcija
 **Zahtev:** Sistem poredi izvodljive opcije prema relevantnim kriterijumima.  
 **Prihvatanje:** poređenje obuhvata primenljive kriterijume bezbednosti, zakonitosti, troška, prihoda/uštede, logistike, vremena, kapaciteta i uticaja; prikazuju se pretpostavke i nepoznanice; obrazložen je redosled; opcija koja nije prošla obaveznu kontrolu ne može biti preporučena kao odobrena.  
@@ -129,11 +128,10 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 **Prihvatanje:** запис садржи датум, количину, јединицу, примаоца/оператера и доказ када је доступан; одбијена количина се бележи одвојено; предаја није завршена без потврде/доказа; VIŠAK не обавља физичко сакупљање, транспорт или прераду.  
 **Veza:** F11, F12; S01, S04.
 
-### FR-023 — Стварни исходи и финансије
-**Zahtev:** Систем одвојено евидентира стварне количине, трошкове, приходе и процењене користи.  
-**Prihvatanje:** стварни трошак/приход може имати доказ; процењена уштеда остаје означена као процена; планирани и стварни исход могу се упоредити; непознат финансијски резултат није нула.  
+### FR-023 — Stvarni ishodi, finansije i potvrda koristi
+**Zahtev:** Sistem odvojeno evidentira stvarne količine, troškove, prihode, ostvarene uštede i procenjene koristi, uz osnovu za njihovo izračunavanje.
+**Prihvatanje:** stvarni trošak/prihod može imati račun, ponudu, očitavanje ili drugi dokaz; procenjena korist ostaje označena kao procena; planirano, procenjeno i ostvareno prikazuju se odvojeno; ušteda se potvrđuje samo na osnovu uporedivih podataka pre i posle mere, uz evidentiranu osnovnu liniju, period, obim i strukturu proizvodnje i relevantne tarife/uslove kada su dostupni; poznate promene obima, sezonalnosti ili drugih faktora navode se kao ograničenja; nepoznat finansijski rezultat nije nula.
 **Veza:** F04, F12; S01–S06.
-
 ### FR-024 — Извештаји и показатељи
 **Zahtev:** Систем обезбеђује преглед губитака, ресурса, мера и исхода по времену и организационим димензијама.  
 **Prihvatanje:** извештај приказује количине, трошкове, узроке и статусе; сваки показатељ има основу/формулу, јединицу и период; упозорава се на непотпуне или неупоредиве податке; могуће је филтрирање по локацији, категорији и периоду.  
@@ -144,11 +142,10 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 **Prihvatanje:** запис има категорију, опис, извор и датум провере када су доступни; технички услови се повезују са материјалима/поступцима; непроверене информације су одвојене; измена базе не мења доказе коришћене у ранијој одлуци.  
 **Veza:** F14; S01–S06.
 
-### FR-026 — Поверљивост и контрола података
-**Zahtev:** Систем управља приступом пословним и личним подацима према улози и одобреној сврси.  
-**Prihvatanje:** корисник приступа само овлашћеним подацима; контакти партнера нису аутоматски јавни; извоз/дељење су ограничени; корисник може видети основне информације о томе шта се дели и са ким.  
-**Veza:** F15; S01–S06.
-
+### FR-026 — Poverljivost, izolacija i kontrola deljenja podataka
+**Zahtev:** Sistem izoluje podatke različitih poslovnih subjekata i upravlja pristupom poslovnim i ličnim podacima prema ulozi, lokaciji i odobrenoj svrsi.
+**Prihvatanje:** korisnik jednog poslovnog subjekta ne može pristupiti podacima drugog bez izričitog ovlašćenja; pristup može biti ograničen na lokacije i odgovornosti; deljenje konkretnog skupa podataka zahteva evidentirano odobrenje ovlašćenog lica i navodi primaoca, obim, svrhu i vreme; korisnik može pregledati aktivna deljenja i istoriju; pristup/deljenje može biti opozvano, a opoziv se evidentira; izvoz i javno prikazivanje su ograničeni; partneri i drugi korisnici ne dobijaju pristup automatski.
+**Veza:** F01, F15; S01–S06.
 ### FR-027 — Увоз и повезивање спољних података
 **Zahtev:** Систем прихвата податке из спољних извора када је интеграција доступна и одобрена.  
 **Prihvatanje:** увезени подаци чувају извор и време увоза; неуспешан/делимичан увоз је видљив; проверава се основна доследност јединица и обавезних поља; ручни и увезени подаци могу се разликовати.  
@@ -166,21 +163,19 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 **Prihvatanje:** различити токови се евидентирају одвојено; интерни rework се приказује само уз одобрену релевантну процедуру; непознати услови активирају упозорење/стручну проверу; узроци се анализирају по серијама и сменама.  
 **Veza:** S02; F02, F03, F07.
 
-### FR-030 — Посластичарски полупроизводи
-**Zahtev:** Систем води одвојене евиденције кремова, филова и других кварљивих полупроизвода, укључујући састав, алергене, време и услове чувања.  
-**Prihvatanje:** различите рецептуре/серије се не спајају аутоматски; поновна употреба се не предлаже без релевантних података и одобрене процедуре; недостајући критични подаци спречавају приказ као безбедно/одобрено; анализирају се учесталост и трошак вишка.  
-**Veza:** S03; F02, F03, F07.
-
+### FR-030 — Poslastičarski poluproizvodi
+**Zahtev:** Sistem vodi odvojene evidencije kremova, filova i drugih kvarljivih poluproizvoda, uključujući sastav, alergene, seriju, vreme nastanka, vremensko-temperaturne događaje, uslove čuvanja i odredište.
+**Prihvatanje:** različite recepture/serije se ne spajaju automatski; beleže se relevantna vremena i temperature nastanka, hlađenja, skladištenja, izlaganja, prenosa i ponovne upotrebe kada su primenljivi; prekid ili nepoznatost kontrolisanih uslova označava se kao kritična praznina; sistem ne izmišlja univerzalne rokove ili temperaturne pragove; ponovna upotreba se ne predlaže bez relevantnih podataka i važeće, verzionisane procedure; evidentira se odgovorno lice i njegovo odobrenje; nedostajući kritični podaci sprečavaju prikaz opcije kao bezbedne/odobrene; analiziraju se učestalost i trošak viška.
+**Veza:** S03; F02, F03, F07, F11.
 ### FR-031 — Разврставање амбалаже и материјала
 **Zahtev:** Систем подржава раздвајање материјала по врсти, чистоћи, контаминацији и условима прихватања.  
 **Prihvatanje:** главни токови су различито евидентирани; контаминација и мешање могу се забележити; услови оператера повезани су са током; систем упозорава на познато неподударање са условима прихватања.  
 **Veza:** S04; F03, F07, F09.
 
-### FR-032 — Анализа енергије и воде
-**Zahtev:** Систем анализира потрошњу енергије и воде у односу на време, обим и структуру производње.  
-**Prihvatanje:** потрошња се уноси из рачуна или очитавања; показатељи приказују основу и период; уочено одступање је раздвојено од потврђеног узрока; мере приказују претпоставке, могуће трошкове и потребу за стручном провером.  
+### FR-032 — Analiza energije i vode
+**Zahtev:** Sistem analizira potrošnju energije i vode u odnosu na vreme, obim i strukturu proizvodnje i omogućava proveru efekta sprovedenih mera.
+**Prihvatanje:** potrošnja se unosi iz računa ili očitavanja uz izvor, period i jedinicu; pre sprovođenja mere definiše se osnovna linija na osnovu raspoloživih uporedivih perioda; poređenje pre/posle prikazuje sirove vrednosti i normalizovane pokazatelje po obimu/strukturi proizvodnje kada je moguće; uzimaju se u obzir tarife, sezonalnost, radno vreme i poznate promene procesa; projektovana i izmerena ušteda prikazuju se odvojeno; neuporedivi ili nepotpuni podaci sprečavaju tvrdnju o potvrđenoj uštedi; predložene mere prikazuju pretpostavke, troškove i potrebu za stručnom proverom.
 **Veza:** S05; F04, F06, F12.
-
 ### FR-033 — Регистар опреме и кварова
 **Zahtev:** Систем евидентира опрему, кварове, одржавање, застоје и повезане губитке.  
 **Prihvatanje:** квар је повезан са опремом и периодом застоја; бележе се погођени производи/серије и шкарт; потврђени трошкови су одвојени од процењене изгубљене продаје; историја приказује понављања.  
@@ -211,6 +206,8 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 - правни статус и доступност сваког пута поступања;
 - модел и учесталост провере партнера;
 - коначну матрицу улога;
+- детаљну политику чувања, брисања, резервних копија и реаговања на инциденте;
+- конкретне рокове и механизам подсећања, који зависе од извора/врсте записа;
 - нефункционалне захтеве, архитектуру, технологију и интерфејс;
 - пословни модел.
 
@@ -225,4 +222,4 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 
 ## 7. Предложени наредни корак
 
-Проверити покривеност: да ли сваки корак сценарија има одговарајући захтев, да ли су све функционалне области F01–F16 оправдано покривене и да ли постоје дупликати или празнине. Потом разрадити нефункционалне захтеве, па тек онда приступити приоритизацији.
+Поново проверити покривеност и тестабилност захтева верзије 0.2. Затим разрадити нефункционалне захтеве, без претпостављања технологије, архитектуре или MVP обима.
