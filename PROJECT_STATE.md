@@ -63,3 +63,8 @@
 ## Regulatory and safety framework
 
 Initial bilingual regulatory and safety framework created in `docs/REGULATORY_AND_SAFETY_FRAMEWORK_SR.md` and `docs/REGULATORY_AND_SAFETY_FRAMEWORK_EN.md`. It defines the need to distinguish food/product/by-product/waste status, food safety and traceability, waste permits, animal-feed restrictions, data protection, and a regulatory checkpoint for recommendations. This is a research baseline, not legal advice or a completed compliance assessment. Further legal and sectoral verification remains required. No implementation or MVP approval is implied.
+
+
+## Functional map — 2026-12-25
+
+Created bilingual working functional map in `docs/FUNCTIONAL_MAP_SR.md` and `docs/FUNCTIONAL_MAP_EN.md`. It defines product boundaries, users and participant roles, the three functional layers (Intelligence, Operational Tools, Knowledge & Research), 16 functional areas (F01–F16), the end-to-end logical workflow, conceptual data vocabulary, evidence and reasoning rules, recommendation principles, unresolved decisions and acceptance criteria for future requirements. This is a working specification for review and validation, not an approved MVP, technical architecture or implementation authorisation.
