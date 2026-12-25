@@ -41,3 +41,8 @@ Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, z
 - [Research invitation — EN](docs/OUTREACH_EMAIL_EN.md)
 - [Upitnik za odgovore putem e-maila — SR](docs/EMAIL_QUESTIONNAIRE_SR.md)
 - [Email research questionnaire — EN](docs/EMAIL_QUESTIONNAIRE_EN.md)
+
+
+## Remote research operations
+- [Operativni protokol za istraživanje na daljinu — SR](docs/REMOTE_RESEARCH_PROTOCOL_SR.md)
+- [Remote research operations protocol — EN](docs/REMOTE_RESEARCH_PROTOCOL_EN.md)
