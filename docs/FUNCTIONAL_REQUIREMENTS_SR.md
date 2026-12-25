@@ -187,11 +187,10 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 **Veza:** S06; F05, F06, F11.
 
 
-### FR-035 — Grupisanje kompatibilnih količina
-**Zahtev:** Sistem omogućava digitalno prepoznavanje i usaglašavanje kompatibilnih količina materijala iz više lokacija ili nezavisnih poslovnih subjekata radi provere zajedničkih uslova prihvata i potencijalno održivije realizacije.
-**Prihvatanje:** grupisanje se predlaže samo kada su materijal, status, kvalitet, kontaminacija, količina, pakovanje i drugi relevantni uslovi kompatibilni; sistem proverava minimalne količine, teritoriju, rokove, kapacitet i uslove primaoca/operatera; svaki učesnik zasebno odobrava konkretan obim podataka koji se deli i svoje učešće; podaci o pojedinačnom poreklu i količini dostupni su samo učesniku na koga se odnose i drugim izričito ovlašćenim licima; ostali učesnici dobijaju samo podatke neophodne za dogovorenu svrhu, po mogućstvu u zbirnom obliku; definišu se količine, termini i odgovornosti samih učesnika; promena uslova pokreće novu proveru i, kada menja договорени обим, ново одобрење; VIŠAK не преузима физичко сакупљање, транспорт, складиштење, власништво над материјалом, уговорну одговорност учесника нити правну улогу оператера.
-**Veza:** F09–F11, F15; S04, uz moguću primenu na druge materijalne tokove kada je opravdano.
-
+### FR-035 — Analiza lokacija unutar istog poslovanja
+**Zahtev:** Sistem može da objedini i uporedi podatke o gubicima i resursima između lokacija koje pripadaju istom poslovnom subjektu i istom korisničkom nalogu, kada je takav pregled potreban za upravljanje tim poslovanjem.
+**Prihvatanje:** podaci se objedinjuju samo unutar istog poslovnog subjekta; svaka lokacija ostaje zasebno pregledljiva; zbirni pokazatelji koriste uporedive jedinice i periode; korisnik može isključiti lokacije ili kategorije koje nisu uporedive; nezavisni poslovni subjekti ne mogu se povezivati, grupisati niti razmenjivati podatke kroz ovu funkciju.
+**Veza:** F01, F04, F13, F15; S01–S06.
 ### FR-036 — Ekonomsko poređenje intervencija na opremi
 **Zahtev:** Sistem podržava upoređivanje opcija popravke, zamene i obezbeđivanja rezervnog kapaciteta za opremu, na osnovu dostupnih podataka i ponuda.
 **Prihvatanje:** poređenje, kada su podaci dostupni, obuhvata jednokratne i tekuće troškove, ponude, procenjeni preostali vek, očekivano održavanje, istoriju i rizik ponovljenog kvara, trošak zastoja i posledične gubitke; pretpostavke, rasponi i nepoznanice su vidljivi; scenariji nisu predstavljeni kao tehnička dijagnoza ili garancija; preporuka zahteva proveru kvalifikovanog servisera i odobrenje odgovornog lica; stvarni trošak i ishod povezuju se sa FR-023.
