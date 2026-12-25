@@ -49,3 +49,12 @@
 - Short phone/online conversations remain optional, not a prerequisite.
 - The questionnaire and outreach templates are working drafts (v0.1) and require a small pilot before broad distribution.
 - No participant responses have been collected yet; no interviews or survey fieldwork have been conducted.
+
+
+## Remote research operations — 2026-12-25
+- Research approach updated to make email questionnaire responses an equal participation route alongside optional short conversations.
+- Added bilingual remote research operations protocol.
+- Partial responses are accepted; one polite reminder is the maximum default follow-up for non-response.
+- Contact records are to be kept separate from research data; identifying details must not be stored in the public repository.
+- Questionnaire and workflow remain untested and require a 1–2 participant pilot.
+- No fieldwork or participant responses have been collected.
