@@ -40,3 +40,12 @@
 - Pricing and revenue model.
 - Integrations.
 - Production implementation.
+
+
+## Research outreach preparation — 2026-12-25
+- Added bilingual first-contact email templates for inviting bakeries and pastry businesses to participate.
+- Added a bilingual email questionnaire (10 questions) as an alternative to interviews.
+- Participation is voluntary; respondents may skip questions and answer directly by email.
+- Short phone/online conversations remain optional, not a prerequisite.
+- The questionnaire and outreach templates are working drafts (v0.1) and require a small pilot before broad distribution.
+- No participant responses have been collected yet; no interviews or survey fieldwork have been conducted.
