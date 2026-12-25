@@ -196,3 +196,12 @@ Analiza pokrivenosti može se smatrati završenom na dokumentarnom nivou kada:
 - srpska i engleska verzija su sadržinski usklađene.
 
 **Napomena:** Ovo je dokumentarna analiza kandidatskih zahteva. Ona ne dokazuje da je sistem bezbedan, usklađen, tehnički izvodljiv ili validiran u stvarnim pekarama.
+
+
+## 11. Ishod dorade NFR specifikacije
+
+Nalazi NFR-C01–NFR-C11 ugrađeni su u specifikaciju NFR verzije 0.2 na srpskom i engleskom jeziku. Postojeći ID-jevi NFR-001–NFR-024 su sačuvani. Kriterijumi prihvatanja dopunjeni su kontrolama za privatnost agregiranja, istoriju poslovnih događaja, odgovor na incidente, duplirane i prekinute radnje, oporavak priloga uz izolaciju firmi, bezbednost AI konteksta i izlaza, mobilni rad pri slaboj vezi, pristupačnost, rekonstrukciju odluka i životni ciklus podataka.
+
+Dodato je poglavlje o vrstama dokaza provere i minimalnom skupu kritičnih testova. Ova dorada zatvara dokumentarnu obradu nalaza, ali ne predstavlja izvršeno testiranje, pravnu proveru, bezbednosni audit ili terensku validaciju.
+
+Ažurirani dokument: docs/NON_FUNCTIONAL_REQUIREMENTS_SR.md — verzija 0.2.
