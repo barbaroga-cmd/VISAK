@@ -196,3 +196,12 @@ The coverage review is documentarily complete when:
 - Serbian and English versions are substantively aligned.
 
 **Note:** This is a documentary review of candidate requirements. It does not prove that the system is secure, compliant, technically feasible, or validated in real bakeries.
+
+
+## 11. Outcome of the NFR refinement
+
+Findings NFR-C01–NFR-C11 have been incorporated into NFR specification version 0.2 in Serbian and English. Existing IDs NFR-001–NFR-024 were preserved. Acceptance criteria were expanded for aggregation privacy, business-event history, incident response, duplicate and interrupted actions, attachment recovery with business isolation, AI context and output security, mobile use under weak connectivity, accessibility, decision reconstruction, and data lifecycle controls.
+
+A section defining verification-evidence types and a minimum set of critical tests was added. This completes the documentary treatment of the findings, but does not constitute executed testing, legal review, security audit, or field validation.
+
+Updated specification: docs/NON_FUNCTIONAL_REQUIREMENTS_EN.md — version 0.2.
