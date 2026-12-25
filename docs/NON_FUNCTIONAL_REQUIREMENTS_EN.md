@@ -33,7 +33,7 @@ These are candidate requirements for further elaboration and validation. They do
 ### NFR-001 — Business data isolation
 **Requirement:** Data belonging to different bakeries, pastry businesses, and other business entities shall be isolated so that one user cannot access another entity's data without explicit authorisation.
 **Acceptance:** access tests confirm that a user cannot read, modify, search, export, or infer another business's data through the user interface, API, search, reports, or other available paths; unauthorised attempts are denied and logged; exceptions for approved collaboration are limited to the exact approved scope.
-**Additional acceptance criteria:** For collaboration or pooling quantities across businesses, a view discloses only information necessary for the agreed purpose; individual contributions, identities, and commercial patterns are not visible to other participants without separate authorisation. Each participant separately approves the scope and purpose of sharing and can revoke approval. Small groups and aggregate views are checked for indirect disclosure of identity or business data.
+**Additional acceptance criteria:** Access to data belonging to another independent business entity is prohibited. The system does not provide quantity pooling, joint operations, or business-data exchange between independent businesses.
 **Traceability:** FR-002, FR-026; F01, F15.
 
 ### NFR-002 — Authentication and session management
