@@ -39,7 +39,7 @@
 - [Dnevnik odluka](DECISION_LOG.md)
 
 ## Status
-Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti, kao i početna specifikacija nefunkcionalnih zahteva verzije 0.1 na srpskom i engleskom, uz analizu njene pokrivenosti funkcionalnih zahteva, scenarija i regulatornih kontrola. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
+Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti, kao i specifikacija nefunkcionalnih zahteva verzije 0.2 sa 24 kandidatska zahteva na srpskom i engleskom, unapređena nakon analize pokrivenosti, uz analizu njene pokrivenosti funkcionalnih zahteva, scenarija i regulatornih kontrola. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
 
 ## Princip rada
 Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
