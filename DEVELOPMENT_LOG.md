@@ -1,9 +1,9 @@
 # VIŠAK — Development Log
 
 ## 2026-12-25 — Repository foundation
-- Confirmed repository: `barbaroga-cmd/VISAK`.
+- Confirmed repository: barbaroga-cmd/VISAK.
 - Confirmed GitHub app access with push permission.
-- Confirmed repository slug uses ASCII `VISAK`; product/documentation name remains `VIŠAK`.
+- Confirmed repository slug uses ASCII VISAK; product/documentation name remains VIŠAK.
 - Added initial bilingual project charter, research baseline, product concept, and governance documents.
 - Added project state and development/decision logs.
 - No MVP, technology stack, or production implementation approved.
@@ -28,12 +28,20 @@
 ## 2026-12-25 — Functional map
 - Created Serbian and English functional map documents.
 - Established product purpose and boundaries, separated VIŠAK responsibilities from user/expert and external-operator responsibilities, detailed the three product layers, defined 16 functional capability areas (F01–F16), a logical workflow, conceptual data entities, evidence discipline, recommendation gates, open decisions, and minimum acceptance criteria for future requirements.
-- Updated README and project state. No MVP, technology stack, or implementation scope was approved.
+- No MVP, technology stack, or implementation scope was approved.
 
 ## 2026-12-25 — End-to-end user scenarios
-- Created `docs/USER_SCENARIOS_SR.md` and `docs/USER_SCENARIOS_EN.md`.
+- Created docs/USER_SCENARIOS_SR.md and docs/USER_SCENARIOS_EN.md.
 - Defined six initial scenarios: unsold bakery products; dough remnants and non-conforming products; pastry creams/fillings/semi-finished products; packaging and other materials; excessive energy/water consumption; equipment failures and downtime.
-- Each scenario describes its trigger and context, required information, workflow, safety/regulatory and responsibility boundaries, exceptions/risks, and success criteria.
-- Added common cross-scenario capabilities and open questions for requirements analysis.
+- Each scenario describes trigger/context, required information, workflow, safety/regulatory and responsibility boundaries, exceptions/risks, and success criteria.
+- Added common cross-scenario capabilities and open questions.
+- Scenarios are illustrative working models, not field-validated findings.
+
+## 2026-12-25 — Functional requirements specification
+- Created docs/FUNCTIONAL_REQUIREMENTS_SR.md and docs/FUNCTIONAL_REQUIREMENTS_EN.md.
+- Defined 34 candidate functional requirements (FR-001–FR-034): 27 shared capabilities and 7 scenario-specific requirements.
+- Added verifiable acceptance criteria and traceability to functional areas and user scenarios.
+- Identified cross-requirement dependencies and safety/regulatory control gates.
+- Explicitly left priorities, MVP, implementation, architecture, technology, and integrations undecided.
 - Updated README and PROJECT_STATE.
-- Scenarios are illustrative working models, not field-validated findings. They do not approve an MVP, architecture, technology stack, or implementation.
+- Requirements are a working baseline for coverage review, not approved implementation commitments.
