@@ -169,3 +169,12 @@ The research phase is not complete merely because the planned number of intervie
 ## 12. Limitations
 
 This is a proposed plan. Interviews have not been conducted, the sample is not representative, and willingness to pay cannot be established solely through positive reactions to an idea. Further evidence from actual behavior, existing costs, and eventually a pilot is required.
+
+
+## 11. Methodology update — remote research
+
+Research may be conducted without travel or in-person meetings. The email questionnaire is an equal data-collection channel; phone or online conversations are optional. Participants may skip questions and submit partial responses. The `REMOTE_RESEARCH_PROTOCOL_EN.md` governs contact, reminders, response handling, processing and data protection.
+
+The initial target of 12–15 participants remains exploratory, not statistically representative. Participant self-selection and varying levels of detail in email responses must be reported as limitations. The questionnaire and operational workflow should be piloted with 1–2 participants before wider distribution.
+
+This update adapts the data-collection method; it does not change the research objectives or predetermine the findings.
