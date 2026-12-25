@@ -140,7 +140,6 @@ Ovi zahtevi su kandidati za dalju razradu i validaciju. Ne predstavljaju izbor t
 
 ### NFR-020 — Proširivost i integracije
 **Zahtev:** Sistem treba da omogući buduće dodavanje funkcija, lokacija, korisnika i spoljnih integracija bez narušavanja integriteta i izolacije podataka.
-**Prihvatanje:** granice i ugovori razmene podataka su dokumentovani; integracija ne dobija širi pristup nego što joj je potreban; greške i delimični prenosi su prepoznatljivi; promene formata mogu se kontrolisano obraditi; konkretni obim skaliranja i integracija definiše se prema potvrđenim potrebama.
 **Prihvatanje:** granice i ugovori razmene podataka su dokumentovani; integracija ne dobija širi pristup nego što joj je potreban; greške i delimični prenosi su prepoznatljivi; promene formata mogu se kontrolisano obraditi; konkretni obim skaliranja i integracija definiše se prema potvrđenim potrebama. Spoljni sistemi i AI servisi nemaju pristup izvan odobrenog obima. Integritet ponovljenih zahteva, sprečavanje dupliranja i bezbedno ponavljanje radnji proveravaju se prema NFR-009, dok se nepoznat ishod prekinute radnje proverava prema NFR-011.
 **Veza:** FR-001, FR-026–FR-027; F01, F15, F16.
 
