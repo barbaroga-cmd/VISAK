@@ -193,12 +193,7 @@ Ove odluke se donose tek nakon procene rizika, potvrde potreba, pravne provere i
 
 ## 6. Predlog daljeg postupka
 
-1. Proveriti pokrivenost funkcionalnih zahteva FR-001–FR-038 nefunkcionalnim zahtevima.
-2. Razraditi testabilne scenarije za najkritičnije zahteve: izolaciju podataka, pristup, rezervne kopije i oporavak, bezbedno ponašanje pri nepoznatom stanju, mobilnu upotrebljivost i pouzdanost AI preporuka.
-3. Utvrditi merljive ciljeve performansi, dostupnosti, oporavka i troškova tek kada budu poznati očekivani obim i realni resursi.
-4. Izraditi zajedničku proveru funkcionalnih i nefunkcionalnih zahteva, međuzavisnosti i kriterijuma prihvatanja.
-5. Tek potom razmatrati prioritete, mogući MVP i tehnologiju.
-
+Integrisana provera funkcionalnih i nefunkcionalnih zahteva završena je i zabeležena u `REQUIREMENTS_COVERAGE_REVIEW_SR.md` i engleskoj verziji. Ne ponavljati opštu proveru pokrivenosti niti dodavati nove NFR kategorije bez dokazane potrebe. Sledeći korak je izrada ograničenog skupa kritičnih test-scenarija za najvažnije rizike. Brojčane ciljeve odrediti tek kada budu poznati očekivani obim, rizik i realni resursi.
 
 ## 8. Dokazi provere i testabilnost
 
