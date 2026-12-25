@@ -186,6 +186,27 @@ Kriterijumi prihvatanja opisuju šta mora biti proverljivo, ali ne propisuju teh
 **Prihvatanje:** евидентирају се план, одговорно лице, сервис и исход; одложено/пропуштено одржавање може се означити; понављање квара после интервенције може се идентификовати; систем не поставља техничку дијагнозу нити одобрава небезбедну поправку.  
 **Veza:** S06; F05, F06, F11.
 
+
+### FR-035 — Grupisanje kompatibilnih količina
+**Zahtev:** Sistem omogućava digitalno prepoznavanje i usaglašavanje kompatibilnih količina materijala iz više lokacija ili nezavisnih poslovnih subjekata radi provere zajedničkih uslova prihvata i potencijalno održivije realizacije.
+**Prihvatanje:** grupisanje se predlaže samo kada su materijal, status, kvalitet, kontaminacija, količina, pakovanje i drugi relevantni uslovi kompatibilni; prikazuju se poreklo i količina svakog učesnika; sistem proverava minimalne količine, teritoriju, rokove, kapacitet i uslove primaoca/operatera; svaki učesnik zasebno odobrava deljenje podataka i učešće; definišu se odgovornosti, količine i termini; promena uslova pokreće novu proveru; VIŠAK ne preuzima fizičko sakupljanje, transport, skladištenje ili pravnu ulogu operatera.
+**Veza:** F09–F11, F15; S04, uz moguću primenu na druge materijalne tokove kada je opravdano.
+
+### FR-036 — Ekonomsko poređenje intervencija na opremi
+**Zahtev:** Sistem podržava upoređivanje opcija popravke, zamene i obezbeđivanja rezervnog kapaciteta za opremu, na osnovu dostupnih podataka i ponuda.
+**Prihvatanje:** poređenje, kada su podaci dostupni, obuhvata jednokratne i tekuće troškove, ponude, procenjeni preostali vek, očekivano održavanje, istoriju i rizik ponovljenog kvara, trošak zastoja i posledične gubitke; pretpostavke, rasponi i nepoznanice su vidljivi; scenariji nisu predstavljeni kao tehnička dijagnoza ili garancija; preporuka zahteva proveru kvalifikovanog servisera i odobrenje odgovornog lica; stvarni trošak i ishod povezuju se sa FR-023.
+**Veza:** F04–F06, F10–F12; S06.
+
+### FR-037 — Podsetnici i ponovna provera
+**Zahtev:** Sistem podržava podsetnike i zadatke za ponovnu proveru podataka, partnera, dozvola, ponuda, uslova prihvata, procedura i regulatornih izvora čija aktuelnost može da istekne ili se promeni.
+**Prihvatanje:** zapis koji zahteva proveru može imati datum poslednje i sledeće provere, odgovorno lice i status; podsetnik se aktivira prema evidentiranom roku ili poznatom događaju promene; propuštena ili neuspešna provera prikazuje se kao otvorena; zastareo podatak ne prikazuje se kao aktuelno potvrđen; korisnik može odložiti ili zatvoriti zadatak uz beleženje razloga i dokaza; podsetnik sam po sebi ne potvrđuje važenje dozvole ili pravila.
+**Veza:** F07, F09, F11, F14; S01–S06.
+
+### FR-038 — Verzije regulatornih pravila i uticaj promena
+**Zahtev:** Sistem čuva verzije regulatornih izvora i pravila korišćenih u klasifikaciji, proveri ili preporuci i identifikuje ranije aktivne slučajeve na koje nova ili izmenjena informacija može uticati.
+**Prihvatanje:** zapis pravila sadrži izvor, relevantnu odredbu, datum objave/važenja i datum provere kada su poznati; ranija verzija korišćena u odluci ostaje sačuvana; promena izvora ne prepisuje istorijski osnov prethodne odluke; sistem može označiti povezane aktivne preporuke/slučajeve za ponovnu proveru uz obrazloženje i izvor; ne daje automatski konačno pravno tumačenje niti tvrdi da je promena primenljiva bez stručne provere.
+**Veza:** F07, F14; S01–S06.
+
 ## 4. Међузависности и контролне тачке
 
 - FR-010 и FR-011 су предуслови за релевантне препоруке у S01–S04.
