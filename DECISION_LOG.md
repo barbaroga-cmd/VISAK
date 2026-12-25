@@ -29,3 +29,12 @@
 - **Date:** 2026-12-25
 - **Decision:** Do not begin production implementation or declare an MVP until key user needs, requirements, priorities, and quality criteria have been sufficiently defined.
 - **Status:** Accepted.
+
+
+## D-007 — Individual bakery as the product's operating unit
+- **Date:** 2026-12-25
+- **Decision:** VIŠAK is primarily a practical digital tool that each bakery or pastry business uses independently to understand and solve its own operational losses and resource-efficiency problems.
+- **Boundary:** No network, marketplace, pooled-quantity coordination, or cross-business collaboration is part of the core product. External providers may be researched as options for an individual business, but they are not system participants or a condition for product value.
+- **Internal scope:** Where relevant, a business may analyse its own locations under its own account and authority. This does not include independent businesses.
+- **Development principle:** Build and test concrete working capabilities with available resources. Documentation is limited to what enables a decision, implementation, safe operation, or verification.
+- **Status:** Accepted.
