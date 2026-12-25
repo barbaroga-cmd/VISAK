@@ -206,3 +206,43 @@ The refinement of `FUNCTIONAL_REQUIREMENTS_EN.md` version 0.2 addresses all eigh
 This review confirms that the identified gaps have been addressed in the requirement text. It does not confirm that the requirements have been validated in real bakeries, are implementable in a selected architecture, or are legally sufficient. The NFR specification must separately elaborate security, privacy, data isolation, availability, performance, reliability, backups, recovery, accessibility, maintainability, and interoperability.
 
 **Conclusion:** Version 0.2 provides more complete documentary coverage of findings G-01–G-08 and is a stronger basis for elaborating non-functional requirements. It is not implementation approval or evidence of market/field validation.
+
+
+## 12. Integrated review of functional and non-functional requirements
+
+**Scope:** FR-001–FR-038, NFR-001–NFR-024, capability areas F01–F16, scenarios S01–S06, and the regulatory/safety framework. This is a documentary review, not software testing, legal assessment, security audit, or field validation.
+
+### 12.1. Coverage result
+
+- All 16 capability areas and all six scenarios have explicit links to functional requirements.
+- Core functions have corresponding non-functional support: isolation and access (FR-002/026 ↔ NFR-001–008); integrity and history (FR-003–007/023–025 ↔ NFR-006/009–010/016); continuity and mobile use (FR-003/021/022/027 ↔ NFR-011–014); analytical reliability and controlled decisions (FR-010–020/030/038 ↔ NFR-016–018/023); integrations, maintenance, and export (FR-026–027 ↔ NFR-019–024).
+- No major capability area without requirements was identified, and no new general NFR category is currently justified.
+- The existing specifications are sufficient as a working basis for the next elaboration stage, but are not ready to be formally frozen or implemented.
+
+### 12.2. Corrections made in this review
+
+1. **FR-035 — privacy in pooled quantities:** aligned with FR-026 and NFR-001/NFR-007. Individual participant data are not visible to others by default; each participant approves the specific sharing scope; other participants receive only the minimum information needed for the shared purpose. VIŠAK does not assume ownership, contractual responsibility, or the physical/legal role of an operator.
+2. **FR-037 — re-verification:** clarified that an external-source change can trigger an event only if the system actually receives or reliably registers it. Continuous monitoring of all laws, partners, or quotations is not promised.
+3. **FR-022 — handover evidence:** reported/unverified status is separated from confirmed handover. An actual event can therefore be recorded before evidence is received without being falsely shown as confirmed.
+4. **NFR-020 — integrations:** duplicate/retry rules already covered by NFR-009 and NFR-011 were removed. NFR-020 now focuses on access boundaries and data exchange.
+
+### 12.3. Dependencies and control boundaries
+
+- **Safety and legality are gates, not compensable scoring factors:** a favourable price or logistics cannot compensate for a failed mandatory safety or legal check.
+- **AI analyses and proposes; an authorised person approves consequential actions.** An AI output, external document, or discovered partner is not by itself evidence, permission, or approval.
+- **Data isolation also applies to search, reports, attachments, exports, AI context, and pooled quantities.** Aggregation must not indirectly reveal an individual business or its commercial patterns.
+- **Data, evidence, and rules must remain reconstructible to the extent needed for a significant decision**, subject to minimisation, retention, and access controls.
+- **An interruption or unknown outcome is not success.** A record may be reported/unverified/pending; a confirmed outcome requires appropriate evidence.
+- **Mobile use is a basic usability condition**, but a mandatory offline mode has not been defined.
+
+### 12.4. Remaining questions — without expanding the documentation set
+
+These are not reasons to add new general requirements now; they should be resolved when concrete workflows and tests are prepared:
+
+- define scenario-specific critical evidence and who may confirm it;
+- define roles authorised to approve sharing, food/safety checks, and business decisions;
+- determine how indirect disclosure risk is assessed for small aggregates;
+- set measurable performance, availability, recovery, and cost targets only after workload and realistic resources are known;
+- identify applicable evidence, professional checks, and current legal conditions for each material and handling route.
+
+**Conclusion:** no new specification or general requirements are needed. Continue with the existing documents, elaborate concrete critical test scenarios, and only then assess priorities, feasibility, and the scope of the first implementation.
