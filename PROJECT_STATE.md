@@ -12,8 +12,8 @@
 - Initial regulatory and safety framework created in Serbian and English.
 - Functional map established with 16 capability areas (F01–F16).
 - Six initial end-to-end user scenarios created in Serbian and English.
-- Working functional requirements specification created in Serbian and English, with 34 candidate requirements (FR-001–FR-034) and acceptance criteria.
-- Initial functional coverage review completed in Serbian and English.
+- Functional requirements specification refined to version 0.2 in Serbian and English, with 38 candidate requirements (FR-001–FR-038), acceptance criteria, and expanded traceability.
+- Functional requirements coverage review updated to version 0.2 in Serbian and English; all eight findings G-01–G-08 have been addressed at the documentary requirement level.
 
 ## Confirmed boundaries
 - Digital system only; no physical collection, transport, or processing.
@@ -36,20 +36,19 @@
 - No direct duplicate requiring immediate removal was identified.
 - Eight refinement areas were recorded: pooled quantities across sites; economic comparison of equipment interventions; reminders and re-verification; business-data isolation and sharing controls; energy/water savings measurement; partner traceability across scenarios; regulatory-rule versioning; and perishable semi-finished-product criteria.
 - Coverage is documentary only; it does not establish field validity or legal compliance.
-- The current 34-requirement specification remains version 0.1 pending the proposed refinement package.
+- Version 0.2 contains 38 candidate requirements. The eight refinement findings have been addressed in the requirement text; technical, field, and legal validation remain outstanding.
 
 ## Functional requirements status
-- 34 candidate requirements identified: FR-001–FR-027 shared capabilities and FR-028–FR-034 scenario-specific capabilities.
+- 38 candidate requirements identified: FR-001–FR-027 shared capabilities, FR-028–FR-034 scenario-specific capabilities, and FR-035–FR-038 additional cross-cutting capabilities.
 - Each requirement includes a statement, acceptance criteria, and traceability to functional areas/scenarios.
 - Dependencies and mandatory safety/regulatory gates are identified.
 - No priority, MVP assignment, or implementation approval has been made.
-- A second testability review is still needed after the version 0.2 refinement.
+- A further testability review is needed alongside the non-functional requirements and before any implementation approval.
 
 ## Next priorities
-1. Apply justified coverage-review changes to the functional requirements as version 0.2, preserving existing IDs and adding new IDs only for new capabilities.
-2. Recheck scenario and functional-area traceability, regulatory gates, and acceptance criteria.
-3. Elaborate non-functional requirements separately.
-4. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
+1. Elaborate non-functional requirements in Serbian and English, without assuming a technology or architecture.
+2. Review functional and non-functional requirement interactions, testability, and quality gates.
+3. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
 
 ## Not yet approved
 - MVP scope.
