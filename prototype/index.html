@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>VIŠAK — Evidencija gubitaka</title>
+<style>
+:root{--bg:#0d1420;--panel:#151f2e;--panel2:#1b293a;--line:#2a3a4e;--txt:#edf3f8;--muted:#9aabba;--accent:#e4b45d;--good:#69c6a0;--bad:#ef927e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}header{padding:22px 18px 16px;background:linear-gradient(135deg,#18283a,#101827);border-bottom:1px solid var(--line)}.wrap{max-width:900px;margin:auto;padding:0 14px} .brand{font-size:12px;letter-spacing:.2em;color:var(--accent);font-weight:800}.head{display:flex;align-items:end;justify-content:space-between;gap:12px}.head h1{font-size:26px;margin:5px 0 2px}.sub{color:var(--muted);font-size:13px}.local{font-size:11px;color:var(--good);border:1px solid #315b4c;padding:5px 8px;border-radius:20px;white-space:nowrap}
+nav{display:flex;gap:8px;padding:14px 0;overflow:auto}nav button,.btn{border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:10px 13px;border-radius:10px;font:inherit;white-space:nowrap}nav button.active,.primary{background:var(--accent);border-color:var(--accent);color:#18202a;font-weight:750}
+main{padding-bottom:40px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.metric small{color:var(--muted);display:block}.metric strong{font-size:22px;display:block;margin-top:4px}.metric em{font-size:11px;color:var(--muted);font-style:normal}.section{margin:17px 0}.section h2{font-size:18px;margin:0 0 10px}.panel h3{font-size:15px;margin:0 0 12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:#0e1724;color:var(--txt);font:inherit;min-width:0}textarea{min-height:66px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.btn{cursor:pointer}.primary{background:var(--accent)}.danger{color:var(--bad)}.list{display:grid;gap:8px}.item{display:flex;justify-content:space-between;gap:10px;padding:12px;background:#101a28;border:1px solid var(--line);border-radius:10px}.item strong{display:block}.item small{color:var(--muted)}.amount{text-align:right;white-space:nowrap}.empty{padding:18px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}.hidden{display:none}.barrow{display:grid;grid-template-columns:minmax(95px,1fr) 2fr auto;gap:9px;align-items:center;margin:10px 0;font-size:12px}.track{height:9px;background:#27364a;border-radius:10px;overflow:hidden}.fill{height:100%;background:var(--accent);border-radius:10px}.note{color:var(--muted);font-size:12px;margin-top:10px}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.toolbar button{font-size:12px;padding:8px 10px}@media(max-width:560px){.grid{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.head h1{font-size:23px}.local{font-size:10px}.barrow{grid-template-columns:90px 1fr auto}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="brand">VIŠAK / RADNI PROTOTIP</div><div class="head"><div><h1>Gde nastaju gubici?</h1><div class="sub">Jedna pekara. Jasna evidencija. Konkretne odluke.</div></div><div class="local">● Podaci ostaju na ovom uređaju</div></div></div></header>
+<main class="wrap">
+<nav><button class="active" data-tab="overview">Pregled</button><button data-tab="add">Unesi gubitak</button><button data-tab="records">Evidencija</button></nav>
+<section id="overview">
+<div class="grid section"><div class="metric"><small>Ukupna vrednost gubitaka</small><strong id="total">0 RSD</strong><em>za izabrani period</em></div><div class="metric"><small>Evidentirana količina</small><strong id="qty">0 kg</strong><em>ukupno</em></div><div class="metric"><small>Broj zapisa</small><strong id="count">0</strong><em>unetih događaja</em></div></div>
+<div class="panel section"><h3>Gde je finansijski gubitak najveći?</h3><div id="breakdown" class="empty">Još nema podataka. Unesi prvi gubitak da bi analiza počela.</div></div>
+<div class="panel section"><h3>Šta prvo proveriti</h3><div id="insight" class="sub">Kada uneseš nekoliko zapisa, ovde će se pojaviti jednostavni signali iz tvoje evidencije.</div></div>
+<div class="note">Obračun vrednosti koristi unesenu količinu i jedinični trošak. Ovo je evidencioni prototip, ne računovodstveni ili bezbednosni sistem.</div>
+</section>
+<section id="add" class="hidden">
+<div class="panel section"><h2>Novi zapis</h2><form id="entry"><div class="formgrid">
+<div class="field"><label for="date">Datum</label><input id="date" type="date" required></div>
+<div class="field"><label for="category">Vrsta gubitka</label><select id="category"><option>Neprodati proizvodi</option><option>Ostaci testa</option><option>Neuspeli proizvodi / škart</option><option>Bačene sirovine</option><option>Kvarenje poluproizvoda / fila</option><option>Ambalaža i materijali</option><option>Energija</option><option>Voda</option><option>Drugo</option></select></div>
+<div class="field"><label for="name">Proizvod ili materijal</label><input id="name" placeholder="npr. beli hleb, brašno, krem"></div>
+<div class="field"><label for="quantity">Količina</label><input id="quantity" type="number" min="0.001" step="0.001" placeholder="npr. 12.5" required></div>
+<div class="field"><label for="unit">Jedinica</label><select id="unit"><option value="kg">kg</option><option value="kom">kom</option><option value="l">l</option><option value="kWh">kWh</option><option value="m³">m³</option></select></div>
+<div class="field"><label for="cost">Trošak po jedinici (RSD)</label><input id="cost" type="number" min="0" step="0.01" placeholder="ako je poznat"></div>
+<div class="field"><label for="cause">Mogući uzrok</label><select id="cause"><option value="Nepoznato">Nepoznato</option><option>Prevelika proizvodnja</option><option>Slaba prodaja</option><option>Greška u proizvodnji</option><option>Greška u skladištenju</option><option>Kvar opreme</option><option>Oštećenje / kontaminacija</option><option>Istek roka / kvarenje</option><option>Prekomerna potrošnja</option><option>Drugo</option></select></div>
+<div class="field"><label for="status">Status podatka</label><select id="status"><option>Izmereno</option><option>Procenjeno</option></select></div>
+<div class="field full"><label for="notes">Napomena (opciono)</label><textarea id="notes" placeholder="Šta se dogodilo? Kako je količina utvrđena?"></textarea></div>
+</div><div class="actions"><button class="btn primary" type="submit">Sačuvaj zapis</button><button class="btn" type="reset">Poništi</button></div></form></div>
+</section>
+<section id="records" class="hidden"><div class="panel section"><div class="head"><h2>Evidencija</h2><div class="toolbar"><button class="btn" id="export">Izvezi CSV</button><button class="btn danger" id="clear">Obriši sve</button></div></div><div id="recordsList" class="list"><div class="empty">Nema unetih zapisa.</div></div></div></section>
+</main>
+<script>
+const KEY="visak-loss-ledger-v1";let records=[];try{records=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){records=[]}
+const $=id=>document.getElementById(id);const money=n=>new Intl.NumberFormat("sr-RS",{maximumFractionDigits:0}).format(n)+" RSD";const num=n=>new Intl.NumberFormat("sr-RS",{maximumFractionDigits:2}).format(n);
+$("date").value=new Date().toISOString().slice(0,10);
+function save(){localStorage.setItem(KEY,JSON.stringify(records));render()}
+function render(){
+ const total=records.reduce((s,r)=>s+r.value,0),qty=records.reduce((s,r)=>s+(r.unit==="kg"?r.qty:0),0);
+ $("total").textContent=money(total);$("qty").textContent=num(qty)+" kg";$("count").textContent=records.length;
+ const sums={};records.forEach(r=>sums[r.category]=(sums[r.category]||0)+r.value);
+ const sorted=Object.entries(sums).sort((a,b)=>b[1]-a[1]);const max=sorted[0]?.[1]||0;
+ $("breakdown").innerHTML=sorted.length?sorted.map(([k,v])=>'<div class="barrow"><span>'+esc(k)+'</span><div class="track"><div class="fill" style="width:'+(max?Math.max(2,v/max*100):0)+'%"></div></div><b>'+money(v)+'</b></div>').join(""):'<div class="empty">Još nema podataka. Unesi prvi gubitak da bi analiza počela.</div>';
+ const top=sorted[0];let insight="Unesi nekoliko zapisa da bismo mogli da izdvojimo najveće izvore gubitaka.";
+ if(top){const n=records.filter(r=>r.category===top[0]).length;insight="Najveća evidentirana kategorija je „"+top[0]+"“ sa "+money(top[1])+". U toj kategoriji ima "+n+" zapisa. Proveri da li se uzrok ponavlja i da li postoji mera prevencije.";const causes={};records.filter(r=>r.category===top[0]).forEach(r=>causes[r.cause]=(causes[r.cause]||0)+1);const c=Object.entries(causes).sort((a,b)=>b[1]-a[1])[0];if(c&&c[0]!=="Nepoznato")insight+=" Najčešće uneti uzrok: "+c[0]+"."}
+ $("insight").textContent=insight;
+ $("recordsList").innerHTML=records.length?records.slice().reverse().map(r=>'<div class="item"><div><strong>'+esc(r.name||r.category)+'</strong><small>'+esc(r.date)+' · '+esc(r.category)+' · '+esc(r.cause)+' · '+esc(r.status)+'</small></div><div class="amount"><strong>'+num(r.qty)+' '+esc(r.unit)+'</strong><small>'+money(r.value)+'</small></div></div>').join(""):'<div class="empty">Nema unetih zapisa.</div>';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));["overview","add","records"].forEach(t=>$(t).classList.toggle("hidden",t!==b.dataset.tab))}));
+$("entry").addEventListener("submit",e=>{e.preventDefault();const qty=Number($("quantity").value),cost=Number($("cost").value||0);if(!(qty>0))return;records.push({id:Date.now(),date:$("date").value,category:$("category").value,name:$("name").value.trim(),qty,unit:$("unit").value,cost,value:qty*cost,cause:$("cause").value,status:$("status").value,notes:$("notes").value.trim()});save();e.target.reset();$("date").value=new Date().toISOString().slice(0,10);document.querySelector('[data-tab="overview"]').click()});
+$("export").onclick=()=>{if(!records.length)return;const cols=["date","category","name","qty","unit","cost","value","cause","status","notes"];const csv=[cols.join(";"),...records.map(r=>cols.map(k=>'"'+String(r[k]??"").replace(/"/g,'""')+'"').join(";"))].join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));a.download="visak-evidencija.csv";a.click();URL.revokeObjectURL(a.href)};
+$("clear").onclick=()=>{if(confirm("Obrisati sve zapise sa ovog uređaja? Ova radnja se ne može poništiti.")){records=[];save()}};
+render();
+</script></body></html>
