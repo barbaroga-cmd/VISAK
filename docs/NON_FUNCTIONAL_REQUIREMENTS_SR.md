@@ -33,7 +33,7 @@ Ovi zahtevi su kandidati za dalju razradu i validaciju. Ne predstavljaju izbor t
 ### NFR-001 — Zaštita podataka po poslovnom subjektu
 **Zahtev:** Podaci različitih pekara, poslastičarnica i drugih poslovnih subjekata moraju biti izolovani tako da jedan korisnik ne može pristupiti podacima drugog bez izričitog ovlašćenja.
 **Prihvatanje:** testovi pristupa potvrđuju da korisnik ne može čitati, menjati, pretraživati, izvoziti ili zaključivati podatke drugog poslovanja kroz korisnički interfejs, API, pretragu, izveštaje ili druge dostupne putanje; pokušaji neovlašćenog pristupa se odbijaju i beleže; izuzeci za odobreno zajedničko korišćenje ograničeni su na tačno odobreni obim.
-**Dodatni kriterijumi prihvatanja:** Kod zajedničkog korišćenja ili udruživanja količina više firmi, prikaz otkriva samo podatke neophodne za dogovorenu svrhu; pojedinačni doprinosi, identiteti i poslovni obrasci nisu vidljivi drugim učesnicima bez posebnog odobrenja. Svaki učesnik zasebno odobrava obim i svrhu deljenja i može opozvati odobrenje. Mali skupovi i zbirni prikazi proveravaju se zbog mogućeg posrednog otkrivanja identiteta ili poslovnih podataka.
+**Dodatni kriterijumi prihvatanja:** Pristup podacima drugog, nezavisnog poslovnog subjekta nije dozvoljen. Sistem ne pruža funkcije udruživanja količina, zajedničkog nastupa ili razmene poslovnih podataka između nezavisnih firmi.
 **Veza:** FR-002, FR-026; F01, F15.
 
 ### NFR-002 — Autentifikacija i upravljanje sesijama
