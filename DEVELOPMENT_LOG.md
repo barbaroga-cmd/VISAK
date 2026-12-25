@@ -38,3 +38,8 @@
 ## 2026-12-25 — Regulatory and safety framework
 
 Created bilingual initial regulatory and safety framework documents. Covered material status and by-product criteria under Law on Waste Management 109/2025, waste-management permits and roles, food safety/HACCP and traceability, animal-feed/veterinary constraints, packaging and special waste streams, resource-efficiency safety, personal/business data protection, recommendation checkpoints, and unresolved legal verification tasks. The documents are research baselines, not legal advice or final compliance sign-off.
+
+
+## 2026-12-25 — Functional map
+
+Created Serbian and English functional map documents. The map establishes product purpose and boundaries, separates VIŠAK responsibilities from user/expert and external-operator responsibilities, details the three product layers, defines 16 functional capability areas (F01–F16), a logical workflow, conceptual data entities, evidence discipline, recommendation gates, open decisions and minimum acceptance criteria for future requirements. Updated README and project state. No MVP, technology stack or implementation scope was approved.
