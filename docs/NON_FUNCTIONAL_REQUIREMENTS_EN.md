@@ -141,7 +141,7 @@ These are candidate requirements for further elaboration and validation. They do
 ### NFR-020 — Extensibility and integrations
 **Requirement:** The system should support future addition of functions, sites, users, and external integrations without compromising data integrity or isolation.
 **Acceptance:** data-exchange boundaries and contracts are documented; an integration receives no more access than it needs; errors and partial transfers are detectable; format changes can be handled in a controlled manner; specific scaling and integration scope is defined according to validated needs.
-**Additional acceptance criteria:** Integrations and repeated requests have duplicate control and a clear transfer state. A partial, interrupted, or inconsistent transfer is detectable and not presented as complete; retrying is safe or requires verification before repeating a business action. External systems and AI services receive no access beyond the approved scope.
+**Acceptance:** data-exchange boundaries and contracts are documented; an integration receives no more access than it needs; errors and partial transfers are detectable; format changes can be handled in a controlled manner; specific scaling and integration scope is defined according to validated needs. External systems and AI services receive no access beyond the approved scope. Integrity of repeated requests, duplicate prevention, and safe retries are verified under NFR-009, while unknown outcomes after interrupted actions are verified under NFR-011.
 **Traceability:** FR-001, FR-026–FR-027; F01, F15, F16.
 
 ### NFR-021 — Monitoring and operational diagnostics
