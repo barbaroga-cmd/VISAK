@@ -68,3 +68,13 @@
 - Updated README and PROJECT_STATE.
 - The 38 requirements remain candidates for validation; this work does not approve an MVP, technology, architecture, or implementation.
 - Documentary coverage does not establish field validity, technical feasibility, or legal sufficiency.
+
+
+## 2026-12-25 — Non-functional requirements specification v0.1
+- Created docs/NON_FUNCTIONAL_REQUIREMENTS_SR.md and docs/NON_FUNCTIONAL_REQUIREMENTS_EN.md.
+- Defined 24 candidate non-functional requirements (NFR-001–NFR-024), covering data isolation, authentication, authorisation, encryption, secrets, security logging, privacy, retention, data integrity, backups/recovery, availability, performance, mobile usability, accessibility, Serbian localisation, calculation reliability, AI reliability, safe failure, maintainability, extensibility/integrations, monitoring, operating-cost control, compliance change management, and data portability.
+- Added traceability to functional requirements and capability areas, dependencies, open decisions, and readiness criteria.
+- Numeric targets dependent on workload, risk, resources, or technology were deliberately left open rather than invented.
+- No technology, architecture, hosting provider, certification, MVP, or production implementation was selected or approved.
+- Updated README and PROJECT_STATE.
+- The NFR specification remains a working candidate and requires coverage, testability, and joint functional/non-functional review.
