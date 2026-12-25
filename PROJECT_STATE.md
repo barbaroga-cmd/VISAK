@@ -15,7 +15,8 @@
 - Functional requirements specification refined to version 0.2 in Serbian and English, with 38 candidate requirements (FR-001–FR-038), acceptance criteria, and expanded traceability.
 - Functional requirements coverage review updated to version 0.2 in Serbian and English; all eight findings G-01–G-08 have been addressed at the documentary requirement level.
 - Non-functional requirements specification refined to v0.2 in Serbian and English, preserving 24 candidate requirements (NFR-001–NFR-024) and incorporating justified findings NFR-C01–NFR-C11.
-- NFR coverage review v0.1 created in Serbian and English; 11 refinement findings (NFR-C01–NFR-C11) recorded for the next NFR revision.
+- NFR coverage review v0.1 created in Serbian and English; 11 refinement findings (NFR-C01–NFR-C11) incorporated into NFR v0.2.
+- Integrated FR/NFR review completed in the existing bilingual functional coverage review; targeted clarifications made to FR-022, FR-035, FR-037, and NFR-020. No new general requirement category was justified.
 
 ## Confirmed boundaries
 - Digital system only; no physical collection, transport, or processing.
