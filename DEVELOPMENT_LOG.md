@@ -55,3 +55,16 @@
 - Updated README and PROJECT_STATE.
 - Review is documentary and does not validate market demand, field processes, or legal compliance.
 - Functional requirements remain version 0.1; proposed refinements are not yet applied or approved.
+
+
+## 2026-12-25 — Functional requirements refinement v0.2
+- Refined the Serbian and English functional requirements specifications, preserving FR-001–FR-034 and adding FR-035–FR-038.
+- Expanded partner discovery/verification traceability to scenarios S01–S06.
+- Strengthened financial outcome and energy/water savings verification criteria.
+- Strengthened business-data isolation and controlled sharing requirements.
+- Added explicit perishable semi-finished-product time-temperature event, interruption, responsible-person, and versioned-procedure controls.
+- Added requirements for compatible quantity pooling, economic comparison of equipment interventions, reminders/re-verification, and regulatory rule versioning/change impact.
+- Updated the bilingual coverage review with a follow-up assessment of all eight findings G-01–G-08.
+- Updated README and PROJECT_STATE.
+- The 38 requirements remain candidates for validation; this work does not approve an MVP, technology, architecture, or implementation.
+- Documentary coverage does not establish field validity, technical feasibility, or legal sufficiency.
