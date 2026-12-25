@@ -109,3 +109,13 @@
 - Added the integrated findings to the existing bilingual functional requirements coverage review; no new document series was created.
 - Remaining work is limited to concrete critical test scenarios and resolution of ambiguities that block them. No technology, architecture, MVP, or implementation approval was made.
 - Review remains documentary; it does not establish field validity, legal compliance, technical feasibility, or operational security.
+
+## 2026-12-25 — Single-bakery direction and first working prototype
+
+- Accepted the individual bakery/pastry business as the product's operating unit. Cross-business networks, pooled quantities, joint coordination, and exchange of business data are out of scope.
+- Revised FR-035 in Serbian and English: it now covers optional analysis across locations belonging to the same business only.
+- Revised NFR-001 in Serbian and English to remove cross-business collaboration assumptions and explicitly prohibit access to independent businesses' data.
+- Added the first mobile-friendly working prototype at `prototype/index.html`.
+- The prototype supports individual loss records, quantity and unit-cost calculation, category breakdown, simple evidence-based signals from entered records, local browser persistence, and CSV export.
+- Prototype limitation: data are stored only in the current browser/device. This is not production-grade storage, secure multi-user access, backup, or cross-device synchronisation.
+- Next work is hands-on testing and improvement of this concrete workflow, not expansion of documentation or cross-business capabilities.
