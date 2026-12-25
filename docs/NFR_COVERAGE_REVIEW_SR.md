@@ -42,7 +42,7 @@ Oznake:
 | Funkcionalni zahtevi | Pokrivenost | Relevantni NFR | Nalaz |
 |---|---|---|---|
 | FR-001–FR-002 — profil, lokacije, uloge i pristup | Dobra / delimična | NFR-001–003, 013–015, 020 | Potrebno eksplicitnije povezati prava sa lokacijama i spoljnim učesnicima. |
-| FR-003–FR-007 — evidencija, poreklo, jedinice, dokazi i istorija | Dobra / delimična | NFR-006, 008–010, 016, 024 | Nedovoljno precизирани обухват прилога, доказних записа и опоравка; audit događaja treba proširiti. |
+| FR-003–FR-007 — evidencija, poreklo, jedinice, dokazi i istorija | Dobra / delimična | NFR-006, 008–010, 016, 024 | Nedovoljno precizirani obuhvat priloga, dokaznih zapisa i oporavka; audit događaja treba proširiti. |
 | FR-008–FR-009 — katalog, sastav i sledljivost serija | Dobra | NFR-009, 016–018, 023 | Potrebno očuvati verzije podataka/pravila korišćenih u ranijim odlukama. |
 | FR-010–FR-012 — bezbednosne i regulatorne provere, izvori | Dobra | NFR-017, 018, 023 | Potrebna eksplicitnija kontrola pouzdanosti izvora i bezbednosti sadržaja preuzetog spolja. |
 | FR-013–FR-016 — analiza, prevencija i istraživanje opcija | Dobra | NFR-012, 016–019, 022 | AI i proračuni su pokriveni; treba obuhvatiti i bezbedno ponašanje pri delimičnim podacima. |
@@ -51,7 +51,7 @@ Oznake:
 | FR-025–FR-027 — baza znanja, poverljivost i uvoz | Delimična | NFR-001–010, 019–024 | Potrebno ojačati izolaciju u pretrazi/AI kontekstu, bezbednost uvoza i obradu duplikata/nepotpunih prenosa. |
 | FR-028–FR-029 — neprodati proizvodi, ostaci testa | Dobra | NFR-009, 016–018, 023 | Kritične kontrole su prisutne; scenarijski testovi moraju proveriti nepoznato stanje i poreklo podataka. |
 | FR-030 — kvarljivi poslastičarski poluproizvodi | Dobra | NFR-016–018, 023 | Posebno kritična provera vremensko-temperaturnih zapisa, procedura i odobrenja. |
-| FR-031 — ambalaža i materijali | Dobra / delimična | NFR-016–018, 020, 023 | Treba proveriti zastarelost uslova prihvata i dozvola partnera, као и поновну проверу. |
+| FR-031 — ambalaža i materijali | Dobra / delimična | NFR-016–018, 020, 023 | Treba proveriti zastarelost uslova prihvata i dozvola partnera, kao i ponovnu proveru. |
 | FR-032 — energija i voda | Dobra | NFR-009, 012, 016–018 | Pouzdanost poređenja i proračuna je pokrivena; testovi moraju proveriti uporedivost ulaza. |
 | FR-033–FR-034 — oprema, kvarovi i održavanje | Dobra | NFR-009, 012, 016–019 | Tehnička dijagnoza i odobravanje stručnog lica moraju ostati jasno odvojeni od AI procene. |
 | FR-035 — grupisanje kompatibilnih količina | Delimična | NFR-001, 003, 007, 017, 020, 024 | Nedostaju eksplicitni kriterijumi privatnosti, minimalnog otkrivanja i opoziva deljenja u agregiranju. |
@@ -109,12 +109,12 @@ Svi scenariji imaju relevantne NFR kontrole. Nedostaju, međutim, konkretni test
 ### NFR-C06 — Bezbednost AI obrade i spoljnih izvora
 **Povezano:** FR-004, FR-006, FR-012–FR-019, FR-025–FR-027, FR-035, FR-038; NFR-001, 004–007, 017–020, 022–023.  
 **Nalaz:** NFR-017 dobro pokriva činjeničnu pouzdanost, ali nedovoljno jasno pokriva bezbednost samog AI procesa: sadržaj iz spoljnog izvora može biti netačan ili zlonameran; podaci jedne firme ne smeju dospeti u kontekst druge; izlaz modela ne sme samostalno menjati podatke ili izvršavati radnje.  
-**Preporuka:** eksplicitno zahtevati tretiranje spoljnog sadržaja kao nepoverljivog ulaza, izolaciju konteksta po poslovnom subjektu, ograničavanje pristupa AI komponenti, kontrolu izlaza pre upisa ili izvršenja, евиденцију коришћених извора и модела када је релевантно, као и безбедно понашање при недоступности AI услуге. Не везивати захтев за одређеног провајдера.
+**Preporuka:** eksplicitno zahtevati tretiranje spoljnog sadržaja kao nepoverljivog ulaza, izolaciju konteksta po poslovnom subjektu, ograničavanje pristupa AI komponenti, kontrolu izlaza pre upisa ili izvršenja, evidenciju korišćenih izvora i modela kada je relevantno, kao i bezbedno ponašanje pri nedostupnosti AI usluge. Ne vezivati zahtev za određenog provajdera.
 
 ### NFR-C07 — Mobilni rad pri slaboj vezi i prekidu
 **Povezano:** FR-001–FR-007, FR-017–FR-024, FR-027, FR-037; NFR-009, 011–014, 020–021.  
 **Nalaz:** NFR-013 propisuje upotrebljivost na telefonu, a NFR-012 rad pri slabijoj vezi. Nije dovoljno jasno šta se događa kada se veza prekine tokom unosa, čuvanja, prilaganja dokaza ili potvrde predaje.  
-**Preporuka:** zahtevati jasno razlikovanje sačuvanog, nesinhronizovanog, neuspešnog i nepoznatog statusa; sprečiti lažnu potvrdu; očuvati uneti sadržaj gde je moguće; bezbedno ponavljanje bez dupliranja; jasno obavestiti korisnika šta treba ponoviti ili proveriti. Offline režim nije ovim automatski zahtevан.
+**Preporuka:** zahtevati jasno razlikovanje sačuvanog, nesinhronizovanog, neuspešnog i nepoznatog statusa; sprečiti lažnu potvrdu; očuvati uneti sadržaj gde je moguće; bezbedno ponavljanje bez dupliranja; jasno obavestiti korisnika šta treba ponoviti ili proveriti. Offline režim nije ovim automatski zahtevan.
 
 ### NFR-C08 — Čuvanje, brisanje, rezervne kopije i izvoz
 **Povezano:** FR-006–FR-007, FR-023–FR-027, FR-038; NFR-007–010, 024.  
@@ -134,65 +134,65 @@ Svi scenariji imaju relevantne NFR kontrole. Nedostaju, međutim, konkretni test
 ### NFR-C11 — Merljivost i dokazivanje prihvatanja
 **Povezano:** svi FR i NFR; svi S01–S06.  
 **Nalaz:** NFR kriterijumi su uglavnom razumljivi, ali neki koriste široke izraze („odgovarajuće”, „periodično”, „dovoljno brzo”, „primereno”, „kada je potrebno”) bez definisanog načina provere.  
-**Preporuka:** u narednoj verziji za svaki NFR odrediti vrstu dokaza: test, pregled konfiguracije, demonstracija, simulacija prekida, pregled evidencije ili dokumentovana procedura. Brojčane ciljeve performansi, dostupnosti, RPO/RTO i troškova i dalje ostaviti otvorenim док не буду познати обим, ризик и ресурси.
+**Preporuka:** u narednoj verziji za svaki NFR odrediti vrstu dokaza: test, pregled konfiguracije, demonstracija, simulacija prekida, pregled evidencije ili dokumentovana procedura. Brojčane ciljeve performansi, dostupnosti, RPO/RTO i troškova i dalje ostaviti otvorenim dok ne budu poznati obim, rizik i resursi.
 
-## 6. Преглед међузависности и могућих преклапања
+## 6. Pregled međuzavisnosti i mogućih preklapanja
 
-Није утврђен директан дупликат међу NFR-001–NFR-024 који захтева уклањање. Постоје сродни захтеви са различитим улогама:
-- NFR-001 и NFR-003: изолација пословних субјеката није исто што и права приступа унутар једног субјекта.
-- NFR-006 и NFR-021: безбедносна/пословна историја није исто што и оперативно праћење система.
-- NFR-009 и NFR-020: интегритет података није исто што и контрола интеграција.
-- NFR-010 и NFR-008: резервне копије не смеју заобићи правила чувања и брисања.
-- NFR-016, NFR-017 и NFR-018: поузданост прорачуна, AI анализа и безбедно поступање при непознатом стању су повезани, али нису заменљиви.
-- NFR-013 и NFR-014: мобилна употребљивост и приступачност су различите контроле.
+Nije utvrđen direktan duplikat među NFR-001–NFR-024 koji zahteva uklanjanje. Postoje srodni zahtevi sa različitim ulogama:
+- NFR-001 i NFR-003: izolacija poslovnih subjekata nije isto što i prava pristupa unutar jednog subjekta.
+- NFR-006 i NFR-021: bezbednosna/poslovna istorija nije isto što i operativno praćenje sistema.
+- NFR-009 i NFR-020: integritet podataka nije isto što i kontrola integracija.
+- NFR-010 i NFR-008: rezervne kopije ne smeju zaobići pravila čuvanja i brisanja.
+- NFR-016, NFR-017 i NFR-018: pouzdanost proračuna, AI analiza i bezbedno postupanje pri nepoznatom stanju su povezani, ali nisu zamenljivi.
+- NFR-013 i NFR-014: mobilna upotrebljivost i pristupačnost su različite kontrole.
 
-Препоручује се задржавање постојећих 24 ID-а и прецизирање текста/критеријума, уместо ширења листе без јасне потребе.
+Preporučuje se zadržavanje postojećih 24 ID-a i preciziranje teksta/kriterijuma, umesto širenja liste bez jasne potrebe.
 
-## 7. Регулаторни и безбедносни оквир
+## 7. Regulatorni i bezbednosni okvir
 
-На нивоу концепта постоји добра веза између функционалних контролних тачака FR-010–FR-012, FR-017–FR-020, FR-026, FR-030, FR-037–FR-038 и NFR-017, NFR-018, NFR-023.
+Na nivou koncepta postoji dobra veza između funkcionalnih kontrolnih tačaka FR-010–FR-012, FR-017–FR-020, FR-026, FR-030, FR-037–FR-038 i NFR-017, NFR-018, NFR-023.
 
-Ипак:
-- правна дозвољеност и безбедност хране морају остати одвојене од техничке доступности функције;
-- AI анализа не сме бити представљена као правна, ветеринарска, технолошка или HACCP потврда;
-- неважећи, непроверен или недоступан извор не сме се третирати као потврда;
-- евиденција прописа мора чувати историјску верзију коришћену у ранијој одлуци;
-- инциденти са подацима и приступом морају имати документован поступак;
-- конкретне законске рокове, обавезе пријављивања, чувања и брисања треба проверити са важећим прописима и стручним лицем.
+Ipak:
+- pravna dozvoljenost i bezbednost hrane moraju ostati odvojene od tehničke dostupnosti funkcije;
+- AI analiza ne sme biti predstavljena kao pravna, veterinarska, tehnološka ili HACCP potvrda;
+- nevažeći, neproveren ili nedostupan izvor ne sme se tretirati kao potvrda;
+- evidencija propisa mora čuvati istorijsku verziju korišćenu u ranijoj odluci;
+- incidenti sa podacima i pristupom moraju imati dokumentovan postupak;
+- konkretne zakonske rokove, obaveze prijavljivanja, čuvanja i brisanja treba proveriti sa važećim propisima i stručnim licem.
 
-Ова анализа не потврђује правну исправност регулаторног оквира. Потребна је засебна актуелна стручна провера пре примене.
+Ova analiza ne potvrđuje pravnu ispravnost regulatornog okvira. Potrebna je zasebna aktuelna stručna provera pre primene.
 
-## 8. Приоритети за NFR верзију 0.2
+## 8. Prioriteti za NFR verziju 0.2
 
-Препоручени редослед разраде (не представља MVP приоритет):
-1. NFR-001/003/007/020 — изолација и приватност, укључујући FR-035.
-2. NFR-006/009/021 — историја значајних догађаја, интегритет и инциденти.
-3. NFR-009/010/011/020 — интегритет увоза, понављање радњи, резервне копије и опоравак.
-4. NFR-017/018/023 — безбедност AI процеса, извора и контролних пролаза.
-5. NFR-008/010/024 — животни циклус чувања, брисања, резервних копија и извоза.
-6. NFR-012/013/014 — мобилни рад, слаб интернет, приступачност и спречавање грешака.
-7. Сви NFR — прецизнији типови доказа и методе провере.
+Preporučeni redosled razrade (ne predstavlja MVP prioritet):
+1. NFR-001/003/007/020 — izolacija i privatnost, uključujući FR-035.
+2. NFR-006/009/021 — istorija značajnih događaja, integritet i incidenti.
+3. NFR-009/010/011/020 — integritet uvoza, ponavljanje radnji, rezervne kopije i oporavak.
+4. NFR-017/018/023 — bezbednost AI procesa, izvora i kontrolnih prolaza.
+5. NFR-008/010/024 — životni ciklus čuvanja, brisanja, rezervnih kopija i izvoza.
+6. NFR-012/013/014 — mobilni rad, slab internet, pristupačnost i sprečavanje grešaka.
+7. Svi NFR — precizniji tipovi dokaza i metode provere.
 
-## 9. Отворене одлуке које остају отворене
+## 9. Otvorene odluke koje ostaju otvorene
 
-Ова анализа не одређује:
-- технологију, архитектуру, базу података или hosting;
-- offline режим или обавезну синхронизацију у позадини;
-- AI провајдера, модел или локацију обраде;
-- конкретне криптографске механизме или сертификате;
-- бројчане циљеве доступности, перформанси, RPO/RTO;
-- рокове чувања и брисања без правне/пословне провере;
-- број корисника, оптерећење или буџет;
-- MVP и редослед имплементације.
+Ova analiza ne određuje:
+- tehnologiju, arhitekturu, bazu podataka ili hosting;
+- offline režim ili obaveznu sinhronizaciju u pozadini;
+- AI provajdera, model ili lokaciju obrade;
+- konkretne kriptografske mehanizme ili sertifikate;
+- brojčane ciljeve dostupnosti, performansi, RPO/RTO;
+- rokove čuvanja i brisanja bez pravne/poslovne provere;
+- broj korisnika, opterećenje ili budžet;
+- MVP i redosled implementacije.
 
-## 10. Критеријуми завршетка анализе
+## 10. Kriterijumi završetka analize
 
-Анализа покривености може се сматрати завршеном на документарном нивоу када:
-- свих 38 FR имају јасну NFR везу или образложење зашто таква веза није потребна;
-- свих шест сценарија имају препознате критичне NFR контроле;
-- налази имају препоруку и везу са постојећим NFR ID-јевима;
-- дупликати и међузависности су размотрени;
-- отворене бројчане и технолошке одлуке нису измишљене;
-- српска и енглеска верзија су садржински усклађене.
+Analiza pokrivenosti može se smatrati završenom na dokumentarnom nivou kada:
+- svih 38 FR imaju jasnu NFR vezu ili obrazloženje zašto takva veza nije potrebna;
+- svih šest scenarija imaju prepoznate kritične NFR kontrole;
+- nalazi imaju preporuku i vezu sa postojećim NFR ID-jevima;
+- duplikati i međuzavisnosti su razmotreni;
+- otvorene brojčane i tehnološke odluke nisu izmišljene;
+- srpska i engleska verzija su sadržinski usklađene.
 
-**Напомена:** Ово је документарна анализа кандидatskih захтева. Она не доказује да је систем безбедан, усклађен, технички изводљив или валидиран у стварним пекарама.
+**Napomena:** Ovo je dokumentarna analiza kandidatskih zahteva. Ona ne dokazuje da je sistem bezbedan, usklađen, tehnički izvodljiv ili validiran u stvarnim pekarama.
