@@ -191,14 +191,9 @@ This version does not define:
 
 These decisions shall be made only after risk assessment, needs validation, legal review, and comparison of feasible options.
 
-## 6. Proposed next steps
+## 6. Next steps
 
-1. Check coverage of functional requirements FR-001–FR-038 by the non-functional requirements.
-2. Elaborate test scenarios for the most critical requirements: data isolation, access, backups and recovery, safe unknown-state handling, mobile usability, and AI recommendation reliability.
-3. Establish measurable performance, availability, recovery, and cost targets only after expected workload and realistic resources are known.
-4. Conduct a joint review of functional and non-functional requirements, dependencies, and acceptance criteria.
-5. Only then consider priorities, a potential MVP, and technology.
-
+The integrated review of functional and non-functional requirements is complete and recorded in `REQUIREMENTS_COVERAGE_REVIEW_EN.md` and its Serbian version. Do not repeat a broad coverage review or add NFR categories without a demonstrated need. The next step is to define a limited set of critical test scenarios for the main risks. Numeric targets should be set only when expected workload, risk, and realistic resources are known.
 
 ## 8. Verification evidence and testability
 
