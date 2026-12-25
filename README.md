@@ -46,3 +46,9 @@ Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, z
 ## Remote research operations
 - [Operativni protokol za istraživanje na daljinu — SR](docs/REMOTE_RESEARCH_PROTOCOL_SR.md)
 - [Remote research operations protocol — EN](docs/REMOTE_RESEARCH_PROTOCOL_EN.md)
+
+
+## Regulatory and safety framework
+
+- [Regulatorni i bezbednosni okvir sistema VIŠAK — srpski](docs/REGULATORY_AND_SAFETY_FRAMEWORK_SR.md)
+- [Regulatory and Safety Framework — English](docs/REGULATORY_AND_SAFETY_FRAMEWORK_EN.md)
