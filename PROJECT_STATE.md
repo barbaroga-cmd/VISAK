@@ -66,10 +66,9 @@
 - The review is documentary and does not establish security, legal compliance, field validity, or technical feasibility.
 
 ## Next priorities
-1. Conduct a joint review of FR-001–FR-038 and NFR-001–NFR-024, including end-to-end scenario traceability and acceptance criteria.
-2. Elaborate a consolidated quality gate and critical test scenarios, especially data isolation, recovery, safe unknown-state handling, mobile interruption behaviour, and AI reliability.
-3. Resolve remaining requirement-level ambiguities without selecting technology or MVP prematurely.
-4. Only after requirements are sufficiently clear, assess value, risk, dependencies, feasibility, and potential MVP scope.
+1. Define a limited set of critical test scenarios for data isolation and pooled quantities, safety/legal gates, evidence and decision traceability, recovery, interrupted mobile actions, and AI reliability.
+2. Resolve only ambiguities that block those scenarios; do not add general requirements or documents without a demonstrated need.
+3. After the critical scenarios are sufficiently clear, assess value, risk, dependencies, feasibility, and possible implementation priorities. MVP and technology remain undecided.
 
 ## Not yet approved
 - MVP scope.
