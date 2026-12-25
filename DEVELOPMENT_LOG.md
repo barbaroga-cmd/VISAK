@@ -96,3 +96,16 @@
 - Added verification-evidence methods and a minimum critical verification checklist; numeric thresholds and technology-dependent targets remain open.
 - No technology, architecture, provider, MVP, or production implementation was selected or approved.
 - Updated README and PROJECT_STATE; Serbian and English specifications are maintained as separate, aligned documents.
+
+
+## 2026-12-25 — Integrated FR/NFR review
+
+- Completed a joint documentary review of FR-001–FR-038 and NFR-001–NFR-024 against F01–F16, S01–S06, and the regulatory/safety framework.
+- Confirmed traceability across all capability areas and scenarios; no additional general NFR category or broad requirement expansion was justified.
+- Clarified FR-035 so pooled-quantity coordination does not expose participant-level business data by default and does not imply VIŠAK assumes ownership, contractual responsibility, or operator duties.
+- Clarified FR-037 so re-verification reminders do not imply continuous monitoring or guaranteed detection of external changes.
+- Clarified FR-022 to distinguish reported/unverified handovers from evidence-confirmed handovers.
+- Removed duplicate retry/duplicate-control wording from NFR-020 and referenced NFR-009/NFR-011 as the controlling requirements.
+- Added the integrated findings to the existing bilingual functional requirements coverage review; no new document series was created.
+- Remaining work is limited to concrete critical test scenarios and resolution of ambiguities that block them. No technology, architecture, MVP, or implementation approval was made.
+- Review remains documentary; it does not establish field validity, legal compliance, technical feasibility, or operational security.
