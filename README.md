@@ -33,3 +33,11 @@ Rana konceptualna i istraživačka faza. Istraživački plan, vodič za intervju
 
 ## Princip rada
 Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
+
+
+## Research outreach and email questionnaire
+
+- [Poziv potencijalnim učesnicima — SR](docs/OUTREACH_EMAIL_SR.md)
+- [Research invitation — EN](docs/OUTREACH_EMAIL_EN.md)
+- [Upitnik za odgovore putem e-maila — SR](docs/EMAIL_QUESTIONNAIRE_SR.md)
+- [Email research questionnaire — EN](docs/EMAIL_QUESTIONNAIRE_EN.md)
