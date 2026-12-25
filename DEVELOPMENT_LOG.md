@@ -45,3 +45,13 @@
 - Explicitly left priorities, MVP, implementation, architecture, technology, and integrations undecided.
 - Updated README and PROJECT_STATE.
 - Requirements are a working baseline for coverage review, not approved implementation commitments.
+
+## 2026-12-25 — Functional requirements coverage review
+- Created docs/REQUIREMENTS_COVERAGE_REVIEW_SR.md and docs/REQUIREMENTS_COVERAGE_REVIEW_EN.md.
+- Checked traceability across functional areas F01–F16, scenarios S01–S06, and requirements FR-001–FR-034.
+- Confirmed every functional area and scenario has linked requirements; no direct duplicate requiring immediate removal was found.
+- Recorded eight refinement areas: multi-site quantity pooling; equipment intervention economics; reminders/re-verification; business-data isolation/sharing; energy/water savings verification; partner traceability across scenarios; regulatory rule versioning; perishable semi-finished-product control criteria.
+- Reviewed acceptance-criteria testability and regulatory/safety boundaries.
+- Updated README and PROJECT_STATE.
+- Review is documentary and does not validate market demand, field processes, or legal compliance.
+- Functional requirements remain version 0.1; proposed refinements are not yet applied or approved.
