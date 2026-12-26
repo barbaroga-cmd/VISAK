@@ -1,9 +1,9 @@
 # VIŠAK — Project State
 
-**Last updated:** 2026-12-25  
+**Last updated:** 2026-12-26  
 **Project name:** VIŠAK  
 **Repository:** barbaroga-cmd/VISAK  
-**Phase:** First working prototype — single-business loss tracking
+**Phase:** VIŠAK 2.0 — first functional local application baseline
 
 ## Current position
 - Bilingual project foundation and research preparation materials established.
@@ -89,3 +89,16 @@ Research instruments, scenarios, requirements, and coverage review are preparato
 - The first working prototype is `prototype/index.html`: a mobile-friendly loss ledger with local persistence, cost calculation, category breakdown, basic signals, and CSV export.
 - Prototype data remain in the current browser/device. This is an experimental local prototype, not secure multi-user or production storage.
 - Immediate development focus: test the first workflow, identify practical friction, and improve the tool based on actual use. Avoid creating further documents unless they directly enable implementation or verification.
+
+
+## Implementation baseline — 2026-12-26
+
+- User authorised autonomous creation of the complete VIŠAK application, including visual direction and functional choices.
+- Root `index.html` now contains the VIŠAK 2.0 mobile-first workspace: dashboard, Otpis/Otpad entry, record history with search/filter/edit/delete, product/material catalogue, initial knowledge and safety guidance, derived signals, reports, CSV export, JSON backup and additive import.
+- PWA shell added: `manifest.webmanifest`, `sw.js`, and `icon.svg`.
+- Local data key: `visak-v2-ledger`. Migration reads legacy keys `visak-ledger-v2` and `visak-radni-counts`; legacy keys are not deleted.
+- Import validates the backup shape, skips duplicate IDs, and never overwrites existing records.
+- JavaScript syntax was checked after the first implementation. Browser/device workflow, offline behaviour, legacy migration against real user data, and deployment rendering still require practical verification.
+- Current version is local-first and single-device. It does not provide cloud sync, accounts, multi-user access, remote backup, barcode-to-product matching, image attachment storage, AI classification, or legally validated recommendations.
+- The former `prototype/index.html` remains preserved as a historical prototype.
+- Next priority: verify the live Cloudflare Pages deployment on the user's Android phone; test record creation/edit/delete, JSON export/import, legacy migration and offline reload before adding advanced capabilities.
