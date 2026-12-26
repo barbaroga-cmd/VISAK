@@ -52,7 +52,12 @@ if("serviceWorker"in navigator){
  let registration=null;
  let lastUpdateCheck=0;
  navigator.serviceWorker.addEventListener("controllerchange",()=>{
-  if(!hadController||refreshing||!navigator.serviceWorker.controller)return;
+  if(!navigator.serviceWorker.controller)return;
+  if(!hadController){
+   hadController=true;
+   return;
+  }
+  if(refreshing)return;
   refreshing=true;
   window.location.reload();
  });
