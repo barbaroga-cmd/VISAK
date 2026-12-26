@@ -46,4 +46,30 @@ $("close").onclick=closeCategory;$("overlay").onclick=e=>{if(e.target===$("overl
 $("captureBtn").onclick=()=>$("camera").click();$("camera").onchange=e=>{const f=e.target.files?.[0];if(f){photoName=f.name;$("photoStatus").textContent="Izabrana fotografija: "+f.name+". U ovoj verziji fotografija nije poslata na server niti je AI analizira."}};
 $("scanBtn").onclick=async()=>{if("BarcodeDetector"in window){try{const d=new BarcodeDetector({formats:["ean_13","ean_8","upc_a","upc_e","qr_code","code_128"]});const input=document.createElement("input");input.type="file";input.accept="image/*";input.capture="environment";input.onchange=async()=>{if(!input.files?.[0])return;const bmp=await createImageBitmap(input.files[0]);const found=await d.detect(bmp);toast(found.length?"Očitano: "+found[0].rawValue:"Kod nije prepoznat. Unesi stavku ručno.")};input.click()}catch{toast("Skeniranje nije podržano. Unesi stavku ručno.")}}else{const code=prompt("Unesi barkod broj:");if(code)toast("Očitani kod: "+code+" · Povezivanje sa katalogom nije aktivno.")}};
 renderCategories();render();switchView("home");
-if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+if("serviceWorker"in navigator){
+ let hadController=!!navigator.serviceWorker.controller;
+ let refreshing=false;
+ let registration=null;
+ let lastUpdateCheck=0;
+ navigator.serviceWorker.addEventListener("controllerchange",()=>{
+  if(!hadController||refreshing||!navigator.serviceWorker.controller)return;
+  refreshing=true;
+  window.location.reload();
+ });
+ const checkForUpdate=()=>{
+  if(!registration||document.visibilityState!=="visible")return;
+  const now=Date.now();
+  if(now-lastUpdateCheck<30000)return;
+  lastUpdateCheck=now;
+  registration.update().catch(()=>{});
+ };
+ document.addEventListener("visibilitychange",()=>{
+  if(document.visibilityState==="visible")checkForUpdate();
+ });
+ window.addEventListener("load",async()=>{
+  try{
+   registration=await navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"});
+   checkForUpdate();
+  }catch{}
+ });
+}
