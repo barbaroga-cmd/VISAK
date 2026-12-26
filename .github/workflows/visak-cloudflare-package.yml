@@ -1,0 +1,20 @@
+name: Package VIŠAK for Cloudflare
+on:
+  push:
+    paths:
+      - "cloudflare-upload/**"
+      - ".github/workflows/visak-cloudflare-package.yml"
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create deployment ZIP
+        run: |
+          cd cloudflare-upload
+          zip -j ../VISAK-Cloudflare-Upload.zip index.html manifest.webmanifest sw.js icon.svg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VISAK-Cloudflare-Upload
+          path: VISAK-Cloudflare-Upload.zip
+          retention-days: 7
