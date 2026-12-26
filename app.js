@@ -7,7 +7,7 @@ const catalog={
 };
 const segments={otpis:{title:"Gotovi prehrambeni proizvodi izdvojeni iz prodaje",reasons:["Neprodat","Oštećen","Kvalitet","Istekao rok","Povraćaj","Drugo"]},...catalog};
 let segment="otpis",reason="Neprodat",counts={},itemReasons={},records=[],activeCategory=null,selectedProduct=null,detailTab="options",view="entry",photoName="";
-try{const s=JSON.parse(localStorage.getItem(STORE)||"{}");counts=s.counts||{};records=s.records||[]}catch{}
+try{const raw=localStorage.getItem(STORE);if(raw){const s=JSON.parse(raw);counts=s.counts||{};records=s.records||[]}else{const legacy=JSON.parse(localStorage.getItem("visak-ledger-v2")||"[]");if(Array.isArray(legacy)){records=legacy.map(r=>({...r,items:(r.items||[]).map(x=>({...x,qty:Number(x.qty??x.quantity??0)}))}));if(records.length)persist()}}}catch{}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function persist(){localStorage.setItem(STORE,JSON.stringify({counts,records}))}
 function toast(s){$("toast").textContent=s;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2200)}
