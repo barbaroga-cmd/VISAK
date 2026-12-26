@@ -119,3 +119,13 @@
 - The prototype supports individual loss records, quantity and unit-cost calculation, category breakdown, simple evidence-based signals from entered records, local browser persistence, and CSV export.
 - Prototype limitation: data are stored only in the current browser/device. This is not production-grade storage, secure multi-user access, backup, or cross-device synchronisation.
 - Next work is hands-on testing and improvement of this concrete workflow, not expansion of documentation or cross-business capabilities.
+
+
+## 2026-12-26 — VIŠAK 2.0 implementation baseline
+- Replaced the root application entry point with a mobile-first local workspace for dashboard, Otpis/Otpad records, catalogue, initial knowledge guidance, derived insights, reports, CSV export and JSON backup/restore.
+- Added PWA manifest, service worker and SVG app icon.
+- Added a new local data key and a non-destructive migration path from the two known legacy localStorage keys.
+- JSON import is additive and skips duplicate record IDs; existing records are not overwritten.
+- Updated README and PROJECT_STATE to distinguish the implemented local baseline from capabilities that remain future work.
+- Static syntax checks passed for the application JavaScript and service worker; the manifest passed JSON parsing.
+- Real-device behaviour, Cloudflare deployment, offline lifecycle and migration with the user's existing local data remain to be verified.
