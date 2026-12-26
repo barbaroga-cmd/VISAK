@@ -1,8 +1,79 @@
 <!doctype html>
 <html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f6f1"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./styles.css"><title>VIŠAK</title></head><body>
-<header class="top"><div class="topin"><div class="brand"><div class="logo"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 3.8a18.2 18.2 0 1 0 17.7 22.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M25.5 5.2 40 7.5 34 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 28.5c1.4-7.2 7.4-12.1 17.8-14.7-1 10.1-6.3 16-15.8 17.4" fill="none" stroke="#a87943" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.2 30.2 27.8 18" fill="none" stroke="#a87943" stroke-width="2.6" stroke-linecap="round"/></svg><span>VIŠAK</span></div><button id="help" aria-label="O aplikaciji">?</button></div><nav class="tabs" id="mainTabs"><button class="tab active" data-segment="otpis">Otpis</button><button class="tab blue" data-segment="otpad">Otpad</button><button class="tab amber" data-segment="spec">Specifični ostaci</button></nav></div></header>
-<main><div id="entryView"><div class="tools"><button class="tool" id="captureBtn"><span>📷</span>Capture<small>Fotografiši stavku</small></button><button class="tool" id="scanBtn"><span>▦</span>Scan<small>Barkod ili QR</small></button></div><input id="camera" type="file" accept="image/*" capture="environment" hidden><div class="reason-title">RAZLOG UNOSA</div><div class="reasons" id="reasons"></div><div id="categoryArea"><div class="section"><div><small>OTPIS</small><h2>Izaberi kategoriju</h2></div></div><div id="categories" class="categories"></div></div><div id="groups"></div><div class="group custom-wrap"><div class="grouphead"><h2>Dodaj stavku koja nije na listi</h2><span class="pill">BRZI UNOS</span></div><div class="custom"><input id="customName" placeholder="Naziv proizvoda ili materijala"><button id="addCustom">+ Dodaj</button></div><div class="hint">Nova stavka se dodaje u odgovarajući segment i današnji unos.</div></div><div id="photoStatus" class="hint"></div></div><div id="historyView" class="hidden"><div class="panel"><h3>Sačuvane evidencije</h3><div class="smallmuted">Zapisi se čuvaju lokalno na ovom uređaju.</div><div id="historyList"></div></div></div></main>
+<header class="top"><div class="topin"><div class="brand"><div class="logo"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 3.8a18.2 18.2 0 1 0 17.7 22.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M25.5 5.2 40 7.5 34 20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 28.5c1.4-7.2 7.4-12.1 17.8-14.7-1 10.1-6.3 16-15.8 17.4" fill="none" stroke="#a87943" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.2 30.2 27.8 18" fill="none" stroke="#a87943" stroke-width="2.6" stroke-linecap="round"/></svg><span>VIŠAK</span></div><button id="help" aria-label="O aplikaciji">?</button></div><nav class="tabs hidden" id="mainTabs"><button class="tab active" data-segment="otpis">Otpis</button><button class="tab blue" data-segment="otpad">Otpad</button><button class="tab amber" data-segment="spec">Specifični ostaci</button></nav></div></header>
+<main>
+<section id="homeView" class="home-view">
+  <div class="edu-hero">
+    <div class="edu-eyebrow"><span class="edu-live"></span> UČIMO PRE NEGO ŠTO MENJAMO</div>
+    <h1>Višak nije samo ono što <em>ostane.</em></h1>
+    <p>On nam govori nešto o proizvodnji, potražnji, načinu rada i resursima koje koristimo. Hajde da naučimo da ga razumemo — i da od tog znanja napravimo promenu.</p>
+    <div class="edu-visual" aria-label="Put od proizvodnje preko viška do nove odluke">
+      <div class="edu-orbit orbit-one"></div><div class="edu-orbit orbit-two"></div>
+      <div class="edu-bread">🥖</div><div class="edu-crumb crumb-one">✳</div><div class="edu-crumb crumb-two">·</div>
+      <div class="edu-visual-caption"><span>PROIZVODNJA</span><i></i><span>UVID</span><i></i><span>PROMENA</span></div>
+    </div>
+    <div class="edu-hero-actions"><button class="edu-primary" data-home-start>Upoznaj VIŠAK <span>↓</span></button><span class="edu-time">Kratko istraživanje · interaktivno</span></div>
+  </div>
+
+  <section class="edu-section">
+    <div class="edu-kicker">01 / RAZUMEVANJE</div>
+    <div class="edu-heading"><h2>Šta sve može biti višak?</h2><p>Različiti tokovi zahtevaju različito razumevanje i postupanje.</p></div>
+    <div class="edu-streams">
+      <button class="edu-stream stream-food" data-learn-toggle="learn-otpis" aria-expanded="false">
+        <span class="stream-symbol">🥐</span><span class="stream-copy"><b>OTPIS</b><small>Gotovi prehrambeni proizvodi</small></span><span class="stream-arrow">＋</span>
+      </button>
+      <div class="edu-expand" id="learn-otpis" hidden><p>Proizvodi koji nisu prodati, oštećeni su, ne odgovaraju kvalitetu ili su na drugi način izdvojeni iz redovne prodaje.</p><div class="edu-example"><b>Primer</b><span>Neprodata peciva na kraju prodajnog dana.</span></div><button data-home-segment="otpis">Istraži otpis u VIŠKU <span>→</span></button></div>
+      <button class="edu-stream stream-material" data-learn-toggle="learn-otpad" aria-expanded="false">
+        <span class="stream-symbol">♻️</span><span class="stream-copy"><b>OTPAD</b><small>Materijali i ostaci iz procesa</small></span><span class="stream-arrow">＋</span>
+      </button>
+      <div class="edu-expand" id="learn-otpad" hidden><p>Ne-prehrambeni materijali i ostaci koji nastaju tokom proizvodnje, pakovanja, održavanja ili drugih procesa.</p><div class="edu-example"><b>Primer</b><span>Ostatak ambalaže ili materijal koji više nije upotrebljiv.</span></div><button data-home-segment="otpad">Istraži otpad u VIŠKU <span>→</span></button></div>
+      <button class="edu-stream stream-special" data-learn-toggle="learn-special" aria-expanded="false">
+        <span class="stream-symbol">🛢️</span><span class="stream-copy"><b>SPECIFIČNI OSTACI</b><small>Posebni tokovi sa posebnim pravilima</small></span><span class="stream-arrow">＋</span>
+      </button>
+      <div class="edu-expand" id="learn-special" hidden><p>Neki ostaci zahtevaju posebnu klasifikaciju, uslove sakupljanja, skladištenja i predaje. Ne treba ih mešati sa običnim otpadom.</p><div class="edu-example"><b>Primer</b><span>Iskorišćeno ulje od prženja.</span></div><button data-home-segment="spec">Istraži specifične ostatke <span>→</span></button></div>
+    </div>
+    <div class="edu-note"><span>!</span><p><b>Važno:</b> naziv kategorije sam po sebi ne određuje šta je bezbedno ili dozvoljeno dalje raditi sa materijalom. Uvek su važni sastav, stanje, poreklo i propisi.</p></div>
+  </section>
+
+  <section class="edu-section edu-cycle-section">
+    <div class="edu-kicker">02 / UČIMO DA PREPOZNAMO</div>
+    <div class="edu-heading"><h2>Svaki višak ima svoj put.</h2><p>Prvo razumemo šta se dogodilo. Tek onda odlučujemo šta je najbolje uraditi.</p></div>
+    <div class="edu-cycle">
+      <button class="cycle-step" data-learn-toggle="cycle-origin" aria-expanded="false"><span class="cycle-number">01</span><span><b>Kako je nastao?</b><small>Proizvodnja · potražnja · kvalitet · organizacija</small></span><span class="cycle-plus">＋</span></button>
+      <div class="cycle-line"></div><div class="edu-expand cycle-expand" id="cycle-origin" hidden><p>Uzrok je često važniji od samog ostatka. Ako razumemo zašto se višak ponavlja, možda možemo da sprečimo da ponovo nastane.</p></div>
+      <button class="cycle-step" data-learn-toggle="cycle-profile" aria-expanded="false"><span class="cycle-number">02</span><span><b>Šta nam je ostalo?</b><small>Vrsta · sastav · količina · stanje</small></span><span class="cycle-plus">＋</span></button>
+      <div class="cycle-line"></div><div class="edu-expand cycle-expand" id="cycle-profile" hidden><p>Hleb bez dodataka, pecivo sa semenkama i kolač sa kremom nisu isti materijal. Njihove razlike menjaju mogućnosti i ograničenja.</p></div>
+      <button class="cycle-step" data-learn-toggle="cycle-action" aria-expanded="false"><span class="cycle-number">03</span><span><b>Šta možemo da promenimo?</b><small>Sprečiti · ponovo upotrebiti · preraditi · pravilno zbrinuti</small></span><span class="cycle-plus">＋</span></button>
+      <div class="cycle-line"></div><div class="edu-expand cycle-expand" id="cycle-action" hidden><p>Prednost ima sprečavanje nastanka viška. Ako je već nastao, razmatramo samo bezbedne, proverene i zakonski dozvoljene mogućnosti.</p></div>
+      <button class="cycle-step" data-learn-toggle="cycle-result" aria-expanded="false"><span class="cycle-number">04</span><span><b>Da li smo napredovali?</b><small>Rezultat · naučena lekcija · nova odluka</small></span><span class="cycle-plus">＋</span></button>
+      <div class="edu-expand cycle-expand" id="cycle-result" hidden><p>Promena ima smisla tek kada proverimo šta se dogodilo: da li je gubitak smanjen, da li je postupak bolji i šta smo naučili.</p></div>
+    </div>
+  </section>
+
+  <section class="edu-section">
+    <div class="edu-kicker">03 / UPOZNAJ PLATFORMU</div>
+    <div class="edu-heading"><h2>VIŠAK uči zajedno sa pekarom.</h2><p>Nije samo mesto za unos podataka. To je alat za razumevanje, istraživanje i unapređenje svakodnevnog rada.</p></div>
+    <div class="edu-pillars">
+      <div class="edu-pillar"><span>🔎</span><div><b>Razumemo</b><small>Otkrivamo gde i zašto nastaju gubici.</small></div></div>
+      <div class="edu-pillar"><span>🧠</span><div><b>Učimo</b><small>Znanje povezujemo sa stvarnim situacijama.</small></div></div>
+      <div class="edu-pillar"><span>🧪</span><div><b>Isprobavamo</b><small>Testiramo promene i proveravamo rezultate.</small></div></div>
+      <div class="edu-pillar"><span>🌱</span><div><b>Stvaramo vrednost</b><small>Bolje koristimo resurse i delimo ostvarenu korist.</small></div></div>
+    </div>
+    <div class="edu-bank"><div class="bank-mark">✳</div><div><b>Banka VIŠKA</b><p>Ideja je jednostavna: deo proverene koristi vraća se zaposlenima i unapređenju njihovog radnog okruženja.</p></div></div>
+  </section>
+
+  <section class="edu-final">
+    <div class="edu-kicker">TVOJ PRVI KORAK</div>
+    <h2>Promena počinje time što primećujemo.</h2>
+    <p>Upoznaj ono što nastaje u tvojoj pekari. Svaki dobar uvid može biti početak boljeg načina rada.</p>
+    <button class="edu-primary wide" data-home-segment="otpis">Započni istraživanje <span>→</span></button>
+    <button class="edu-secondary" data-home-segment="otpad">Istraži materijale i otpad</button>
+  </section>
+  <div class="edu-footnote">VIŠAK · Manje gubitaka. Više mogućnosti.</div>
+</section>
+
+<div id="entryView" class="hidden"><div class="tools"><button class="tool" id="captureBtn"><span>📷</span>Capture<small>Fotografiši stavku</small></button><button class="tool" id="scanBtn"><span>▦</span>Scan<small>Barkod ili QR</small></button></div><input id="camera" type="file" accept="image/*" capture="environment" hidden><div class="reason-title">RAZLOG UNOSA</div><div class="reasons" id="reasons"></div><div id="categoryArea"><div class="section"><div><small>OTPIS</small><h2>Izaberi kategoriju</h2></div></div><div id="categories" class="categories"></div></div><div id="groups"></div><div class="group custom-wrap"><div class="grouphead"><h2>Dodaj stavku koja nije na listi</h2><span class="pill">BRZI UNOS</span></div><div class="custom"><input id="customName" placeholder="Naziv proizvoda ili materijala"><button id="addCustom">+ Dodaj</button></div><div class="hint">Nova stavka se dodaje u odgovarajući segment i današnji unos.</div></div><div id="photoStatus" class="hint"></div></div><div id="historyView" class="hidden"><div class="panel"><h3>Sačuvane evidencije</h3><div class="smallmuted">Zapisi se čuvaju lokalno na ovom uređaju.</div><div id="historyList"></div></div></div></main>
 <div id="overlay" class="overlay" hidden><section class="sheet"><div class="grab"></div><header class="sheethead"><div id="catIcon" class="caticon"></div><div><h2 id="catTitle"></h2><small id="catDesc"></small></div><button id="close">×</button></header><p class="subhead"><b>Vrste proizvoda</b><small>Količine unosiš ovde</small></p><div id="products"></div><footer><div><b id="total">0 stavki · 0 kom</b><small>Unete količine</small></div><button id="save">Sačuvaj unos</button></footer></section></div>
 <section id="detail" class="screen" hidden><header class="detailhead"><button id="back">‹</button><div><small id="crumb">OTPIS</small><b id="detailName"></b></div></header><div id="detailContent" class="detailcontent"></div></section>
 <section id="page" class="screen" hidden><header class="detailhead"><button id="home">‹</button><b id="pageTitle"></b></header><div id="pageContent" class="detailcontent"></div></section>
-<div id="toast" class="toast"></div><nav class="nav" id="bottomNav"><button class="active" data-view="entry"><b>▦</b>Unos</button><button data-view="history"><b>▤</b>Istorija</button><button id="summaryBtn"><b>◷</b>Pregled</button></nav><script type="module" src="./app.js"></script></body></html>
+<div id="toast" class="toast"></div><nav class="nav" id="bottomNav"><button class="active" data-view="home"><b>✳</b>Početak</button><button data-view="entry"><b>▦</b>Unos</button><button data-view="history"><b>▤</b>Istorija</button><button id="summaryBtn"><b>◷</b>Pregled</button></nav><script type="module" src="./app.js"></script></body></html>
