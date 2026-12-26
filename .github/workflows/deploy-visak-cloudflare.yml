@@ -2,12 +2,6 @@ name: Deploy VISAK to Cloudflare Pages
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "cloudflare-upload/**"
-      - ".github/workflows/deploy-visak-cloudflare.yml"
 
 permissions:
   contents: read
