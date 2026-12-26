@@ -22,7 +22,7 @@ export const categories=[
 {id:"cakes",name:"Kolači i slatki program",icon:"🍰",desc:"Kolači, biskviti, kreme, filovi i dekoracije",products:[
 {id:"muffin",name:"Mafin",icon:"🧁",unit:"kom",group:"Suvi kolači",tags:["Pečeno testo"],summary:"Mogućnosti zavise od recepture, punjenja i preliva."},
 {id:"sponge",name:"Biskvit",icon:"🍰",unit:"kom",group:"Biskviti i kore",tags:["Biskvitno testo"],summary:"Dalja primena zavisi od sastava i dokumentovane bezbednosti."},
-{id:"creamcake",name:"Kolač sa kremom",icon:"🍮",unit:"kom",group:"Kremasti proizvodi",tags:["Krema","Osetljiv proizvod"],summary:"Zahteva strogu procenu vremena, temperature i bezbednosti."},
+{id:"creamcake",name:"Kolač sa kremom",icon:"🍮",unit:"kom",group:"Kremasti proizvodi",tags:["Krema","Osetljiv proizvod"],summary:"Zahteva strogu procenu vremena, temperature i bezbednosti."}]} ,
 {id:"other",name:"Ostalo",icon:"🧺",desc:"Pekarski i poslastičarski proizvodi koji ne pripadaju drugim grupama",products:[
 {id:"other-product",name:"Ostali pekarski proizvod",icon:"🧺",unit:"kom",group:"Nerazvrstani proizvodi",tags:["Potrebna klasifikacija"],summary:"Pre upisa mogućnosti iskorišćavanja potrebno je utvrditi sastav, dodatke, postupak proizvodnje i stanje proizvoda."},
 {id:"other-sweet",name:"Ostali slatki proizvod",icon:"🍬",unit:"kom",group:"Nerazvrstani slatki program",tags:["Potrebna klasifikacija"],summary:"Potrebno je utvrditi recepturu, punjenja, alergene, postupak i uslove čuvanja."}
