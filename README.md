@@ -12,9 +12,13 @@
 - Fokus: sprečavanje gubitaka, identifikacija tokova, procena vrednosti, izbor najboljih opcija i praćenje rezultata.
 - Sistem ne obavlja fizičko sakupljanje, transport ili preradu.
 
-## Prvi funkcionalni prototip
-- [Otvori prototip evidencije gubitaka](prototype/index.html) — unos količina i troška, pregled kategorija, osnovni signali i izvoz CSV.
-- Podaci se trenutno čuvaju lokalno u pregledaču na uređaju; prototip nije produkcioni sistem niti sinhronizuje podatke između uređaja.
+## Aplikacija — VIŠAK 2.0
+- [Pokreni VIŠAK](index.html) — mobilno prilagođen radni prostor za evidenciju otpisa i otpada, katalog, osnovne uvide, izveštaje i upravljanje rezervnim kopijama.
+- PWA osnova: `manifest.webmanifest`, `sw.js` i `icon.svg`.
+- Podaci se čuvaju lokalno u pregledaču na uređaju. JSON rezervna kopija omogućava prenos i vraćanje zapisa; CSV služi za tabelarnu analizu.
+- Aplikacija može da prikaže prethodne lokalne evidencije kroz migraciju iz ključeva `visak-ledger-v2` i `visak-radni-counts`. Originalni ključevi se ne brišu.
+- Ovo je funkcionalna lokalna verzija za testiranje, ne cloud sinhronizacija, višekorisnički sistem ili potvrđena produkciona platforma.
+- Stariji demonstracioni prototip ostaje sačuvan u `prototype/index.html`.
 
 ## Koncept proizvoda
 1. **Inteligencija** — prepoznavanje, analiza, istraživanje i preporuka.
@@ -45,7 +49,7 @@
 - [Dnevnik odluka](DECISION_LOG.md)
 
 ## Status
-Rana konceptualna i istraživačka faza. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti, kao i specifikacija nefunkcionalnih zahteva verzije 0.2 sa 24 kandidatska zahteva na srpskom i engleskom, unapređena nakon analize pokrivenosti, uz analizu njene pokrivenosti funkcionalnih zahteva, scenarija i regulatornih kontrola. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. MVP i tehnološka platforma nisu odobreni.
+Konceptualna i istraživačka osnova sada je praćena prvom funkcionalnom implementacijom VIŠAK 2.0. Pripremljeni su projektna osnova, istraživački materijali, regulatorni i bezbednosni okvir, funkcionalna mapa, početni skup korisničkih scenarija, specifikacija funkcionalnih zahteva verzije 0.2 sa 38 kandidatskih zahteva i naknadna provera pokrivenosti, kao i specifikacija nefunkcionalnih zahteva verzije 0.2 sa 24 kandidatska zahteva na srpskom i engleskom, unapređena nakon analize pokrivenosti, uz analizu njene pokrivenosti funkcionalnih zahteva, scenarija i regulatornih kontrola. Zahtevi nisu konačno odobreni niti prioritizovani. Intervjui nisu sprovedeni; tržišna potreba, spremnost na plaćanje i operativni uslovi nisu potvrđeni. Implementacija 2.0 je početna radna verzija; MVP, produkciona arhitektura, cloud sinhronizacija i tehnološke integracije nisu potvrđeni.
 
 ## Princip rada
-Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Ne uvoditi implementaciju pre definisanja potreba, prioriteta i kriterijuma kvaliteta.
+Graditi praktično, dokazima potkrepljeno i postepeno. Razlikovati činjenice, zaključke, pretpostavke i nepoznanice. Bezbednost hrane, sledljivost i pravna usklađenost imaju prednost nad automatskim preporukama. Ne predstavljati procenjene mogućnosti kao potvrđene ishode.
