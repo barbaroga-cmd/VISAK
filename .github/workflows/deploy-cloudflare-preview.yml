@@ -19,9 +19,9 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p dist
-          cp index.html styles.css app.js data.js manifest.webmanifest sw.js icon-192.svg icon-512.svg dist/
+          cp index.html styles.css app.js data.js manifest.webmanifest sw.js icon-192.svg icon-512.svg icon-192.png icon-512.png dist/
 
-      - name: Deploy preview to Cloudflare Pages
+      - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
