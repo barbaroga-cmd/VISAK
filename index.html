@@ -68,8 +68,8 @@
    <article class="knowledge"><div class="catalogemoji">🛢️</div><h3>Iskorišćeno jestivo ulje</h3><p>Voditi ga kao poseban materijalni tok: poreklo, količina, datum, način skladištenja i predaja. Potencijalni tretman zavisi od kvaliteta i zahteva ovlašćenih operatera.</p><div class="caution">Ne mešati sa drugim otpadom. Proveriti lokalne zahteve, evidenciju predaje i ovlašćenja pre konačnog postupanja.</div></article>
    <article class="knowledge"><div class="catalogemoji">📦</div><h3>Ambalaža i материјали</h3><p>Kartон, папир, фолија и пластика морају се класификовати према стварном саставу, слојевима, премазима, контаминацији и могућности раздвајања.</p><div class="caution">Назив материјала није довољан за избор рециклаже. Проверити спецификацију и услове прихвата локалног оператера.</div></article>
   </div>
-  <div class="sectionhead"><div><h3>Пут од записа до одлуке</h3><p>VIŠAK не прескаче провере да би брже понудио одговор.</p></div></div>
-  <div class="panel"><div class="insight"><div class="insightico">01</div><div><b>Идентификуј</b><p>Шта је настало? Који су састав, количина, стање и порекло?</p></div></div><div class="insight"><div class="insightico">02</div><div><b>Разуми</b><p>Зашто је настало? Да ли се образац понавља и може ли се спречити?</p></div></div><div class="insight"><div class="insightico">03</div><div><b>Провери</b><p>Безбедност, правни статус, техничке услове, опрему и трошкове.</p></div></div><div class="insight"><div class="insightico">04</div><div><b>Одлучи и измери</b><p>Изабери одговорну опцију, забележи исход и стварно остварену вредност.</p></div></div></div>
+  <div class="sectionhead"><div><h3>Put od zapisa do odluke</h3><p>VIŠAK ne preskače provere da bi brže ponudio odgovor.</p></div></div>
+  <div class="panel"><div class="insight"><div class="insightico">01</div><div><b>Identifikuj</b><p>Šta je nastalo? Koji su sastav, količina, stanje i poreklo?</p></div></div><div class="insight"><div class="insightico">02</div><div><b>Razumi</b><p>Zašto je nastalo? Da li se obrazac ponavlja i može li se sprečiti?</p></div></div><div class="insight"><div class="insightico">03</div><div><b>Proveri</b><p>Bezbednost, pravni status, tehničke uslove, opremu i troškove.</p></div></div><div class="insight"><div class="insightico">04</div><div><b>Odluči i izmeri</b><p>Izaberi odgovornu opciju, zabeleži ishod i stvarno ostvarenu vrednost.</p></div></div></div>
  </section>
  <section class="view" id="view-reports">
   <div class="sectionhead"><div><h3>Извештаји и анализа</h3><p>Подаци из евиденције, без измишљених процена.</p></div><button class="btn btn-line" id="exportCsv">⇩ Извези CSV</button></div>
@@ -134,7 +134,7 @@ let records=[],filter="sve",editing=null,catFilter="sve";
 function safeParse(s){try{return JSON.parse(s)}catch(e){return null}}
 function normaliseRecord(r){
  if(!r||typeof r!=="object")return null;
- const seg=r.segment==="otpad"?"otpad":"otpis";
+ const seg=(r.segment==="otpad"||r.segment==="spec")?"otpad":"otpis";
  let items=Array.isArray(r.items)?r.items:[];
  const mapped=items.map(x=>({name:String(x.name||x.product||"Nepoznata stavka"),qty:Number(x.qty??x.quantity??0),unit:String(x.unit||"kom"),reason:String(x.reason||"Nije navedeno"),category:String(x.category||"Nerazvrstano")})).filter(x=>x.qty>0&&Number.isFinite(x.qty));
  if(!mapped.length)return null;
